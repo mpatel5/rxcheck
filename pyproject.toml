@@ -1,0 +1,34 @@
+[project]
+name = "rxcheck"
+version = "0.1.0"
+description = "An evaluated drug-drug interaction checker: label keyword baseline vs LLM-only vs retrieval + LLM"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "requests>=2.31",
+  "pyyaml>=6.0",
+  "rank-bm25>=0.2.2",
+  "anthropic>=0.40",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.30"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+rxcheck-fetch = "rxcheck.fetch:main"
+rxcheck-split = "rxcheck.splits:main"
+rxcheck-eval = "rxcheck.evaluate:main"
+rxcheck-burden = "rxcheck.alert_burden:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["rxcheck*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

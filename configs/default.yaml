@@ -1,0 +1,35 @@
+# Every number reported in the write-up comes from a run of this file.
+# Change it -> bump `run_name` so old results are never overwritten.
+run_name: v0
+
+seed: 20261204
+
+paths:
+  ddinter_dir: data/raw/ddinter          # DDInter CSVs (downloaded manually, see README)
+  cache_dir: data/cache                  # openFDA / RxNav / LLM response caches
+  splits_dir: data/splits
+  results_dir: results
+  synthea_medications: data/raw/synthea/medications.csv
+
+splits:
+  # Pairs per severity in the held-out set. "None" = sampled non-interacting pairs.
+  heldout_per_class: {Major: 150, Moderate: 150, Minor: 75, None: 150}
+  dev_per_class:     {Major: 30,  Moderate: 30,  Minor: 15, None: 30}
+  # Only sample drugs that have an openFDA label with a drug_interactions section,
+  # otherwise baseline A and RxCheck can't be compared fairly.
+  require_label: true
+
+retrieval:
+  top_k: 6               # label passages sent to the LLM
+  use_drug_classes: true # expand drug names with ATC / EPC class names from RxClass
+
+llm:
+  provider: anthropic
+  model: null   # set here or via the RXCHECK_MODEL env var; recorded in the results table
+  temperature: 0
+  max_tokens: 600
+  prompt_version: p1
+
+eval:
+  bootstrap_iterations: 2000
+  ci: 0.95

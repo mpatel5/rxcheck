@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+
+# Data is downloaded, not committed (see README > Data)
+data/raw/
+data/cache/
+
+# Splits ARE committed once frozen, so reviewers can rerun the exact evaluation
+!data/splits/
+
+# Keep result summaries, not bulky intermediates
+results/**/per_patient.csv
