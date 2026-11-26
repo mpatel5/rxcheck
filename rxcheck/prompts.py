@@ -22,8 +22,9 @@ Return JSON:
 RAG = """Drug A: {a} (classes: {a_classes})
 Drug B: {b} (classes: {b_classes})
 
-Excerpts from the FDA labels' Drug Interactions sections (may be incomplete; a passage may
-refer to a drug class rather than the drug by name):
+Excerpts from the FDA labels (Boxed Warning, Contraindications, Drug Interactions, Warnings;
+may be incomplete; a passage may refer to a drug class rather than the drug by name, and a
+co-use statement in Boxed Warning or Contraindications is the strongest evidence):
 {passages}
 
 Decide the severity of the A-B interaction. Prefer the label excerpts. If they do not cover

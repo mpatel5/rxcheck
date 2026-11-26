@@ -32,7 +32,7 @@ def active_med_lists(med_csv: str | Path, min_meds: int = 5) -> dict[str, list[s
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="configs/default.yaml")
-    ap.add_argument("--systems", default="keyword,rxcheck")
+    ap.add_argument("--systems", default="openrx_rules,rxcheck")
     ap.add_argument("--max-patients", type=int, default=50)
     ap.add_argument("--min-meds", type=int, default=5)
     args = ap.parse_args(argv)

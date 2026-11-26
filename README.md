@@ -10,20 +10,21 @@ Built for [AI for Medicine: A Global Student Hackathon on the Future of Care](ht
 
 _Filled in from `results/<run>/heldout/summary.md` after the held-out run._
 
-| Metric | keyword | llm_only | rxcheck |
-|---|---|---|---|
-| Major sensitivity (strict) | | | |
-| Major PPV | | | |
-| Specificity (true None) | | | |
-| Alerts per polypharmacy patient | | | |
+| Metric | keyword | openrx_rules | llm_only | rxcheck |
+|---|---|---|---|---|
+| Major sensitivity (strict) | | | | |
+| Major PPV | | | | |
+| Specificity (true None) | | | | |
+| Alerts per polypharmacy patient | | | | |
 
 ## What it compares
 
 | System | How it decides |
 |---|---|
-| `keyword` (baseline A) | Flags a pair when one drug's FDA label "Drug Interactions" section names the other. Strong wording → Major, else Moderate. |
+| `keyword` (baseline A1) | Flags a pair when one drug's FDA label names the other anywhere in the interaction-relevant sections. Strong wording → Major, else Moderate. |
+| `openrx_rules` (baseline A2) | Sentence-level label extraction adapted from OpenRx: scans Boxed Warning, Contraindications, Drug Interactions and Warnings; matches by ingredient and MED-RT drug class; drops negative statements and combination-product mentions; severity from the section matched and strong clinical language. |
 | `llm_only` (baseline B) | LLM classifies the pair from drug names alone. |
-| `rxcheck` | Retrieves the relevant label passages (name match + drug-class match + BM25), then the LLM classifies and cites passages. |
+| `rxcheck` | Retrieves the relevant label passages across those sections (name match + MED-RT class match + BM25, boosted for Boxed Warning / Contraindications), then the LLM classifies severity and cites passages. |
 
 ## Evaluation
 
@@ -56,7 +57,7 @@ rxcheck-fetch --top-n 400                                  # 1. normalize drugs,
 rxcheck-split                                              # 2. freeze dev + held-out sets
 rxcheck-eval --split dev --limit 20                        # 3a. iterate on dev
 rxcheck-eval --split heldout                               # 3b. the reported numbers
-rxcheck-burden --systems keyword,rxcheck --max-patients 50 # 4. alerts per patient
+rxcheck-burden --systems openrx_rules,rxcheck --max-patients 50 # 4. alerts per patient
 streamlit run app/streamlit_app.py                         # demo
 ```
 
@@ -74,6 +75,6 @@ _To write: pharmacists and prescribers screening polypharmacy patients; harm fro
 
 ## Attribution
 
-Data: [openFDA](https://open.fda.gov/) drug labels · [DDInter](https://ddinter.scbdd.com/) · [RxNorm / RxNav / RxClass](https://lhncbc.nlm.nih.gov/RxNav/) (NLM) · [Synthea](https://synthetichealth.github.io/synthea/). Libraries: pandas, NumPy, rank-bm25, Streamlit, pytest.
+Data: [openFDA](https://open.fda.gov/) drug labels · [DDInter](https://ddinter.scbdd.com/) · [RxNorm / RxNav / RxClass](https://lhncbc.nlm.nih.gov/RxNav/) (NLM) · [Synthea](https://synthetichealth.github.io/synthea/). Label-extraction rules, section list and drug-class filter adapted from OpenRx, a clinical pharmacology platform built by the author's team, used with the team's permission. Libraries: pandas, NumPy, rank-bm25, Streamlit, pytest.
 
 **AI tools disclosure:** Claude (Anthropic) helped scaffold the repository structure, data loaders, evaluation harness and tests. All methods were reviewed and are explained by the author.

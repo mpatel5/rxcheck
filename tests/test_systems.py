@@ -43,7 +43,7 @@ def test_rag_maps_citations_and_flags_uncited(workspace):
                    "evidence": "label", "citations": ["P1", "P99"]})
     p = RAG(res(workspace), llm, top_k=3).predict("warfarin", "ibuprofen")
     # P1 = the top-ranked passage (7.2 bleeding risk); P99 is out of range and dropped
-    assert p.severity == "Major" and p.citations == ["warfarin#set-warf:1"]
+    assert p.severity == "Major" and p.citations == ["warfarin#set-warf:DI1"]
     assert "[P1]" in llm.prompts[0]
 
     p2 = RAG(res(workspace), FakeLLM({"severity": "major", "evidence": "label", "citations": []}),

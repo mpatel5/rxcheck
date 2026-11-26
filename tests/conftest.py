@@ -26,6 +26,16 @@ LABELS = {
 }
 
 
+EXTRA_SECTIONS = {
+    "simvastatin": {"contraindications": [
+        "Concomitant administration of strong CYP3A4 inhibitors (e.g., clarithromycin) is contraindicated. "
+        "Simvastatin and ezetimibe tablets are not contraindicated in this setting."]},
+    "lisinopril": {"warnings_and_cautions": [
+        "In a study, lisinopril did not affect the pharmacokinetics of ibuprofen. "
+        "Hyperkalemia may occur with concomitant potassium supplements."]},
+}
+
+
 @pytest.fixture
 def workspace(tmp_path: Path) -> Path:
     """A tmp project: DDInter fixture CSV, drugs.json, pre-filled openFDA cache, config."""
@@ -47,7 +57,9 @@ def workspace(tmp_path: Path) -> Path:
     cache = tmp_path / "data/cache"
     fda = DiskCache(cache, "openfda")
     for drug, text in LABELS.items():
-        fda.set(f"label:{drug}", {"results": [{"set_id": f"set-{drug}", "drug_interactions": [text]}]})
+        rec = {"set_id": f"set-{drug}", "drug_interactions": [text]}
+        rec.update(EXTRA_SECTIONS.get(drug, {}))
+        fda.set(f"label:{drug}", {"results": [rec]})
     for drug in ["ibuprofen", "clarithromycin", "fluconazole", "potassium chloride", "sertraline"]:
         fda.set(f"label:{drug}", {"results": []})
 

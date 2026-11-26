@@ -18,6 +18,8 @@ import requests
 from .cache import DiskCache
 
 RXNAV = "https://rxnav.nlm.nih.gov/REST"
+_DRUG_CLASS_TYPES = frozenset({"MOA", "EPC", "CHEM", "TC", "VA"})
+_CHEM_SELF_RELAS = frozenset({"has_ingredient", "has_active_moiety"})
 _SALTS = re.compile(
     r"\b(hydrochloride|hcl|sodium|potassium|calcium|magnesium|sulfate|mesylate|"
     r"maleate|tartrate|succinate|besylate|citrate|acetate|bromide|phosphate|fumarate)\b",
@@ -91,13 +93,19 @@ class RxNorm:
         return out
 
     def classes(self, rxcui: str) -> list[str]:
+        """Pharmacologic classes from MED-RT (mechanism, established class, chemical, VA),
+        excluding disease / physiologic-effect tags and the CHEM row that is the drug
+        itself. Filter adapted from OpenRx's normalization/rxnorm.py."""
+        data = self._get("/rxclass/class/byRxcui.json", {"rxcui": rxcui, "relaSource": "MEDRT"})
         names: set[str] = set()
-        for source in ("ATC", "DAILYMED"):  # DAILYMED carries EPC classes
-            data = self._get("/rxclass/class/byRxcui.json", {"rxcui": rxcui, "relaSource": source})
-            for info in (data.get("rxclassDrugInfoList") or {}).get("rxclassDrugInfo") or []:
-                cls = info["rxclassMinConceptItem"]["className"].lower()
-                cls = re.sub(r"\s*\[epc\]$", "", cls)
-                names.add(cls)
+        for info in (data.get("rxclassDrugInfoList") or {}).get("rxclassDrugInfo") or []:
+            item = info.get("rxclassMinConceptItem") or {}
+            ctype = str(item.get("classType") or "").upper()
+            rela = str(info.get("rela") or "").lower()
+            if ctype not in _DRUG_CLASS_TYPES or (ctype == "CHEM" and rela in _CHEM_SELF_RELAS):
+                continue
+            if item.get("className"):
+                names.add(re.sub(r"\s*\[\w+\]$", "", item["className"].lower()))
         return sorted(names)
 
     def normalize(self, name: str, with_classes: bool = True) -> Drug:

@@ -14,6 +14,10 @@ from rank_bm25 import BM25Okapi
 
 from ..llm import LLM, parse_json
 from ..openfda import Passage
+
+SECTION_NAMES = {"boxed_warning": "Boxed Warning", "contraindications": "Contraindications",
+                 "drug_interactions": "Drug Interactions", "warnings_and_cautions": "Warnings and Precautions",
+                 "warnings_and_precautions": "Warnings and Precautions", "warnings": "Warnings"}
 from ..prompts import RAG as RAG_PROMPT
 from ..prompts import SYSTEM
 from ..resources import Resources
@@ -46,6 +50,8 @@ def retrieve(res: Resources, drug_a: str, drug_b: str, k: int) -> list[Passage]:
                 s += 3
             if classes and mentions(p.text, classes):
                 s += 2
+            if s >= 2 and p.section in ("boxed_warning", "contraindications"):
+                s += 1  # a co-use mention in BW/CI is the strongest label evidence
             scored.append((s, p))
     scored.sort(key=lambda x: -x[0])
     return [p for s, p in scored[:k] if s > 0]
@@ -59,7 +65,8 @@ class RAG(System):
 
     def predict(self, drug_a: str, drug_b: str) -> Prediction:
         ps = retrieve(self.res, drug_a, drug_b, self.top_k)
-        block = "\n".join(f"[P{i+1}] ({p.drug} label) {p.text}" for i, p in enumerate(ps)) or "(no passages found)"
+        block = "\n".join(f"[P{i+1}] ({p.drug} label, {SECTION_NAMES.get(p.section, p.section)}) {p.text}"
+                          for i, p in enumerate(ps)) or "(no passages found)"
         da, db = self.res.drug(drug_a), self.res.drug(drug_b)
         prompt = RAG_PROMPT.format(a=drug_a, b=drug_b, passages=block,
                             a_classes=", ".join(da.classes[:6]) or "unknown",
