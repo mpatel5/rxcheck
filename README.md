@@ -75,3 +75,5 @@ _To write: pharmacists and prescribers screening polypharmacy patients; harm fro
 ## Attribution
 
 Data: [openFDA](https://open.fda.gov/) drug labels · [DDInter](https://ddinter.scbdd.com/) · [RxNorm / RxNav / RxClass](https://lhncbc.nlm.nih.gov/RxNav/) (NLM) · [Synthea](https://synthetichealth.github.io/synthea/). Libraries: pandas, NumPy, rank-bm25, Streamlit, pytest.
+
+**AI tools disclosure:** Claude (Anthropic) helped scaffold the repository structure, data loaders, evaluation harness and tests. All methods were reviewed and are explained by the author.
