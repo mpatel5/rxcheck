@@ -1,0 +1,355 @@
+{
+  "config": {
+    "run_name": "v0",
+    "seed": 20261204,
+    "paths": {
+      "ddinter_dir": "data/raw/ddinter",
+      "cache_dir": "data/cache",
+      "splits_dir": "data/splits",
+      "results_dir": "results",
+      "synthea_medications": "data/raw/synthea/medications.csv"
+    },
+    "splits": {
+      "heldout_per_class": {
+        "Major": 150,
+        "Moderate": 150,
+        "Minor": 75,
+        "None": 150
+      },
+      "dev_per_class": {
+        "Major": 30,
+        "Moderate": 30,
+        "Minor": 15,
+        "None": 30
+      },
+      "require_label": true
+    },
+    "retrieval": {
+      "top_k": 6,
+      "use_drug_classes": true
+    },
+    "llm": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "temperature": 0,
+      "max_tokens": 600,
+      "prompt_version": "p2"
+    },
+    "eval": {
+      "bootstrap_iterations": 2000,
+      "ci": 0.95
+    }
+  },
+  "metrics": {
+    "keyword": {
+      "n": {
+        "point": 20,
+        "lo": 20,
+        "hi": 20
+      },
+      "major_sens_strict": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_sens_lenient": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_ppv": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_sensitivity": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "any_specificity": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_precision": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "exact_accuracy": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "macro_f1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      }
+    },
+    "openrx_rules": {
+      "n": {
+        "point": 20,
+        "lo": 20,
+        "hi": 20
+      },
+      "major_sens_strict": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_sens_lenient": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_ppv": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_sensitivity": {
+        "point": 0.05,
+        "lo": 0.0,
+        "hi": 0.15
+      },
+      "any_specificity": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_precision": {
+        "point": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "exact_accuracy": {
+        "point": 0.05,
+        "lo": 0.0,
+        "hi": 0.15
+      },
+      "macro_f1": {
+        "point": 0.05555555555555555,
+        "lo": 0.0,
+        "hi": 0.14285714285714288
+      }
+    },
+    "llm_only": {
+      "n": {
+        "point": 20,
+        "lo": 20,
+        "hi": 20
+      },
+      "major_sens_strict": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_sens_lenient": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_ppv": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_sensitivity": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "any_specificity": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_precision": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "exact_accuracy": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "macro_f1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      }
+    },
+    "rxcheck": {
+      "n": {
+        "point": 20,
+        "lo": 20,
+        "hi": 20
+      },
+      "major_sens_strict": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_sens_lenient": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "major_ppv": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_sensitivity": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "any_specificity": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "any_precision": {
+        "point": NaN,
+        "lo": NaN,
+        "hi": NaN
+      },
+      "exact_accuracy": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "macro_f1": {
+        "point": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      }
+    }
+  },
+  "confusion": {
+    "keyword": {
+      "Major": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "Moderate": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "Minor": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "None": {
+        "NaN": 5,
+        "Major": 6,
+        "Moderate": 8,
+        "Minor": 1,
+        "None": 0
+      }
+    },
+    "openrx_rules": {
+      "Major": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "Moderate": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 1,
+        "Minor": 0,
+        "None": 0
+      },
+      "Minor": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "None": {
+        "NaN": 5,
+        "Major": 6,
+        "Moderate": 7,
+        "Minor": 1,
+        "None": 0
+      }
+    },
+    "llm_only": {
+      "Major": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "Moderate": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "Minor": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "None": {
+        "NaN": 5,
+        "Major": 6,
+        "Moderate": 8,
+        "Minor": 1,
+        "None": 0
+      }
+    },
+    "rxcheck": {
+      "Major": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "Moderate": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "Minor": {
+        "NaN": 0,
+        "Major": 0,
+        "Moderate": 0,
+        "Minor": 0,
+        "None": 0
+      },
+      "None": {
+        "NaN": 5,
+        "Major": 6,
+        "Moderate": 8,
+        "Minor": 1,
+        "None": 0
+      }
+    }
+  }
+}

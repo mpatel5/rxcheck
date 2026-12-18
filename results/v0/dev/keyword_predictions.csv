@@ -1,0 +1,21 @@
+pair_id,drug_a,drug_b,true,pred_severity,mechanism,action,citations,evidence,error,seconds
+D0000,macimorelin,magnesium carbonate,,None,,,,none,,0.001
+D0001,apixaban,flurbiprofen,Major,None,,,,none,,0.003
+D0002,monomethyl,osilodrostat,,None,,,,none,,0.001
+D0003,clotrimazole,trabectedin,Moderate,None,,,,none,,0.001
+D0004,bosentan,darolutamide,Moderate,None,,,,none,,0.001
+D0005,quinidine,trastuzumab emtansine,,None,,,,none,,0.002
+D0006,ozanimod,palbociclib,Major,None,,,,none,,0.003
+D0007,natalizumab,tofacitinib,Major,None,,,,none,,0.004
+D0008,carbinoxamine,phenobarbital,Moderate,None,,,,none,,0.001
+D0009,diclofenac,rivaroxaban,Major,None,,,,none,,0.003
+D0010,olaparib,oxaliplatin,Moderate,None,,,,none,,0.003
+D0011,idelalisib,ponatinib,Moderate,None,,,,none,,0.002
+D0012,carboplatin,ciprofloxacin,Minor,None,,,,none,,0.003
+D0013,idelalisib,triamcinolone,Major,None,,,,none,,0.001
+D0014,docetaxel,osilodrostat,Moderate,None,,,,none,,0.003
+D0015,methotrexate,trabectedin,Moderate,None,,,,none,,0.001
+D0016,peginterferon beta-1a,vilanterol,,None,,,,none,,0.003
+D0017,sipuleucel-t,vemurafenib,,None,,,,none,,0.001
+D0018,bedaquiline,pentamidine,Major,None,,,,none,,0.001
+D0019,ketoconazole,pegaspargase,Moderate,None,,,,none,,0.001

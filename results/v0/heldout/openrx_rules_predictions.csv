@@ -1,0 +1,526 @@
+pair_id,drug_a,drug_b,true,pred_severity,mechanism,action,citations,evidence,error,seconds
+H0000,metronidazole,moxifloxacin,Minor,None,,,,none,,0.002
+H0001,macimorelin,metronidazole,Minor,None,,,,none,,0.001
+H0002,hydroxychloroquine,methadone,Major,None,,,,none,,0.003
+H0003,etravirine,ixazomib,Moderate,None,,,,none,,0.002
+H0004,deferasirox,flutamide,Moderate,None,,,,none,,0.001
+H0005,loperamide,nefazodone,Major,None,,,,none,,0.002
+H0006,diphenhydramine,peginterferon beta-1a,,None,,,,none,,0.001
+H0007,cyclophosphamide,fludarabine,,None,,,,none,,0.001
+H0008,crizotinib,toremifene,Major,None,,,,none,,0.001
+H0009,lefamulin,macimorelin,Major,Major,"7.1 Drugs that Prolong QT Interval Co-administration of MACRILEN with drugs that prolong the QT interval (such as antipsychotic medications (e.g., chlorpromazine, haloperidol, thioridazine, ziprasidone), antibiotics (e.g., moxifloxacin), Class 1A (e.g., quinidine, procainamide) and Class III (e.g., ",,macimorelin#6034c9b8:DI0,label,,0.001
+H0010,brimonidine,etanercept,,None,,,,none,,0.002
+H0011,salbutamol,triamcinolone,Minor,None,,,,none,,0.001
+H0012,hydrocodone,salmeterol,,Major,"Monoamine Oxidase Inhibitors (MAOIs) The concomitant use of opioids and MAOIs, such as phenelzine, tranylcypromine, or linezolid, may manifest as serotonin syndrome, or opioid toxicity (e.g., respiratory depression, coma) [see WARNINGS ].",,hydrocodone#092f4694:DI8,label,,0.004
+H0013,doxepin,famotidine,Moderate,None,,,,none,,0.001
+H0014,lapatinib,venetoclax,Major,None,,,,none,,0.001
+H0015,flutamide,pimozide,Major,None,,,,none,,0.001
+H0016,cobimetinib,itraconazole,Major,Major,Axitinib Bosutinib Cabazitaxel Cabozantinib Ceritinib Cobimetinib a Crizotinib Dabrafenib Dasatinib Docetaxel Ibrutinib Lapatinib Nilotinib Olaparib a Pazopanib Sunitinib Trabectedin Trastuzumab-emtansine Vinca alkaloids Avoid use during and 2 weeks after itraconazole treatment.,,cobimetinib#c387579e:DI1;itraconazole#43ded1aa:DI10,label,,0.003
+H0017,brimonidine,loperamide,Moderate,None,,,,none,,0.001
+H0018,gefitinib,sodium,,None,,,,none,,0.002
+H0019,deflazacort,etanercept,Major,None,,,,none,,0.002
+H0020,talazoparib,topotecan,Moderate,None,,,,none,,0.001
+H0021,deferasirox,imatinib,Moderate,None,,,,none,,0.002
+H0022,efavirenz,pentamidine,Major,None,,,,none,,0.002
+H0023,cobicistat,methylprednisolone,Major,Moderate,"Corticosteroids: e.g., betamethasone budesonide ciclesonide dexamethasone fluticasone methylprednisolone mometasone triamcinolone ↓ cobicistat ↓ atazanavir ↓ darunavir ↑ corticosteroids Coadministration with oral dexamethasone or other systemic corticosteroids that induce CYP3A may result in loss of",,cobicistat#3784c35c:DI29;methylprednisolone#235ca8cf:DI0,label,,0.002
+H0024,doxorubicin,triptorelin,Moderate,None,,,,none,,0.001
+H0025,darolutamide,fluconazole,Minor,None,,,,none,,0.002
+H0026,ifosfamide,primaquine,,None,,,,none,,0.002
+H0027,ibrutinib,pomalidomide,,None,,,,none,,0.001
+H0028,rifampicin,tacrolimus,Major,Major,"Strong CYP3A Inhibitors ‡ : Protease inhibitors (e.g., nelfinavir, telaprevir, boceprevir, ritonavir), azole antifungals (e.g., voriconazole, posaconazole, itraconazole, ketoconazole), antibiotics (e.g., clarithromycin, troleandomycin, chloramphenicol), nefazodone, letermovir, Schisandra sphenanther",,rifampin#0391f1e1:DI6;tacrolimus#0addf3f5:DI4;tacrolimus#0addf3f5:DI5,label,,0.002
+H0029,miconazole,repaglinide,Moderate,None,,,,none,,0.001
+H0030,lorlatinib,ritonavir,Major,Major,"5.1 Risk of Serious Hepatotoxicity with Concomitant Use of Strong CYP3A Inducers Severe hepatotoxicity occurred in 10 of 12 healthy subjects receiving a single dose of LORBRENA with multiple daily doses of rifampin, a strong CYP3A inducer.",,lorlatinib#004f93d7:DI2;lorlatinib#004f93d7:DI3;lorlatinib#004f93d7:WP3,label,,0.003
+H0031,arsenic trioxide,cisplatin,Major,None,,,,none,,0.001
+H0032,canagliflozin,olodaterol,Moderate,None,,,,none,,0.001
+H0033,baricitinib,rilonacept,Major,None,,,,none,,0.001
+H0034,cyclosporine,vemurafenib,Minor,None,,,,none,,0.003
+H0035,busulfan,levocetirizine,,None,,,,none,,0.001
+H0036,idarubicin,lefamulin,Major,None,,,,none,,0.001
+H0037,diroximel,nilotinib,Moderate,None,,,,none,,0.002
+H0038,ketoconazole,loperamide,Major,Major,"Avoid loperamide hydrochloride capsules in: combination with others drugs or herbal products that are known to prolong the QT interval, including Class 1A (e.g., quinidine, procainamide) or Class III (e.g., amiodarone, sotalol) antiarrhythmics, antipsychotics (e.g., chlorpromazine, haloperidol, thio",,loperamide#03c907d5:DI0;loperamide#03c907d5:DI2;loperamide#03c907d5:DI3,label,,0.002
+H0039,bosutinib,vinblastine,,None,,,,none,,0.001
+H0040,apixaban,nilotinib,Moderate,None,,,,none,,0.002
+H0041,acalabrutinib,amiodarone,Moderate,None,,,,none,,0.002
+H0042,fluphenazine,triptorelin,Moderate,None,,,,none,,0.001
+H0043,lenvatinib,metronidazole,Minor,None,,,,none,,0.001
+H0044,iopamidol,venetoclax,,None,,,,none,,0.001
+H0045,midostaurin,mitotane,Major,Moderate,"Examples Carbamazepine, enzalutamide, mitotane, phenytoin, rifampin, St.",,midostaurin#11fa3fc9:DI5,label,,0.001
+H0046,budesonide,isoprenaline,Minor,None,,,,none,,0.001
+H0047,dabrafenib,levocetirizine,,None,,,,none,,0.001
+H0048,doxepin,imipramine,Moderate,Major,4.2 Co-administration with Monoamine Oxidase Inhibitors (MAOIs) Serious side effects and even death have been reported following the concomitant use of certain drugs with MAO inhibitors.,,doxepin#29b3bf98:CI0;doxepin#29b3bf98:CI2,label,,0.001
+H0049,baricitinib,ruxolitinib,Major,Major,"Serious infections leading to hospitalization or death, including tuberculosis and bacterial, invasive fungal, viral, and other opportunistic infections, have occurred in patients receiving Janus kinase inhibitors for inflammatory conditions.",,ruxolitinib#24da5509:BW6,label,,0.002
+H0050,levofloxacin,ozanimod,Major,None,,,,none,,0.003
+H0051,edoxaban,nelarabine,,None,,,,none,,0.001
+H0052,bortezomib,goserelin,,None,,,,none,,0.001
+H0053,isoprenaline,prednisone,Minor,None,,,,none,,0.001
+H0054,cyproheptadine,zidovudine,,None,,,,none,,0.001
+H0055,degarelix,gilteritinib,Moderate,None,,,,none,,0.001
+H0056,efavirenz,prednisolone,Moderate,None,,,,none,,0.002
+H0057,bortezomib,mitoxantrone,,None,,,,none,,0.002
+H0058,nelarabine,upadacitinib,Major,None,,,,none,,0.001
+H0059,flutamide,ribociclib,Major,None,,,,none,,0.001
+H0060,efavirenz,somatotropin,Moderate,None,,,,none,,0.003
+H0061,prednisolone,vilanterol,Minor,None,,,,none,,0.002
+H0062,macimorelin,ozanimod,Major,None,,,,none,,0.002
+H0063,clofarabine,sodium,,None,,,,none,,0.003
+H0064,upadacitinib,varicella zoster vaccine,Major,None,,,,none,,0.001
+H0065,carvedilol,metformin,,None,,,,none,,0.002
+H0066,etoposide,idelalisib,Moderate,None,,,,none,,0.001
+H0067,dapsone,quetiapine,,None,,,,none,,0.003
+H0068,cenobamate,olaparib,Major,None,,,,none,,0.001
+H0069,entrectinib,vandetanib,Major,None,,,,none,,0.002
+H0070,clofedanol,primidone,Moderate,None,,,,none,,0.0
+H0071,leflunomide,tofacitinib,Major,None,,,,none,,0.002
+H0072,alemtuzumab,canakinumab,Moderate,None,,,,none,,0.002
+H0073,acetylsalicylic acid,fosphenytoin,Minor,None,,,,none,,0.001
+H0074,iopamidol,zafirlukast,,None,,,,none,,0.001
+H0075,cimetidine,phenobarbital,Minor,None,,,,none,,0.0
+H0076,gatifloxacin,thalidomide,Moderate,None,,,,none,,0.001
+H0077,dronedarone,osimertinib,Major,None,,,,none,,0.002
+H0078,asenapine,ciprofloxacin,,None,,,,none,,0.003
+H0079,epinephrine,salicylic acid,,None,,,,none,,0.001
+H0080,abiraterone,crizotinib,Major,None,,,,none,,0.001
+H0081,osimertinib,vemurafenib,Major,None,,,,none,,0.001
+H0082,calaspargase pegol,tocilizumab,Moderate,None,,,,none,,0.001
+H0083,irinotecan,magnesium carbonate,,None,,,,none,,0.001
+H0084,hydroxychloroquine,lumefantrine,Major,None,,,,none,,0.002
+H0085,ocrelizumab,upadacitinib,Major,None,,,,none,,0.002
+H0086,clemastine,clomipramine,Moderate,None,,,,none,,0.001
+H0087,apixaban,cyclosporine,Moderate,None,,,,none,,0.003
+H0088,dabrafenib,prasugrel,,None,,,,none,,0.002
+H0089,monomethyl,niraparib,Moderate,None,,,,none,,0.001
+H0090,anakinra,procarbazine,Moderate,None,,,,none,,0.001
+H0091,loperamide,primaquine,Moderate,None,,,,none,,0.001
+H0092,cyclophosphamide,methotrexate,,None,,,,none,,0.002
+H0093,dexamethasone,methylprednisolone,,None,,,,none,,0.001
+H0094,bosentan,pentamidine,,None,,,,none,,0.001
+H0095,fingolimod,toremifene,Major,None,,,,none,,0.002
+H0096,carbinoxamine,clopidogrel,,None,,,,none,,0.001
+H0097,dronedarone,hydroxychloroquine,Major,Moderate,7.6 Cyclosporine An increased plasma cyclosporin level was reported when cyclosporin and hydroxychloroquine sulfate were co-administered.,,hydroxychloroquine#7e09aeca:DI6,label,,0.002
+H0098,glasdegib,pasireotide,Major,None,,,,none,,0.001
+H0099,fingolimod,selpercatinib,Major,None,,,,none,,0.002
+H0100,carboplatin,theophylline,,None,,,,none,,0.001
+H0101,acalabrutinib,ivacaftor,Moderate,None,,,,none,,0.001
+H0102,adalimumab,hyoscyamine,,None,,,,none,,0.002
+H0103,amiodarone,lenvatinib,Major,None,,,,none,,0.002
+H0104,anagrelide,tramadol,Major,None,,,,none,,0.003
+H0105,carboplatin,ziprasidone,,None,,,,none,,0.003
+H0106,abemaciclib,fluconazole,Moderate,None,,,,none,,0.002
+H0107,methotrexate,vincristine,Moderate,None,,,,none,,0.001
+H0108,cyproheptadine,tripelennamine,Moderate,None,,,,none,,0.0
+H0109,heparin,lefamulin,,None,,,,none,,0.001
+H0110,carboplatin,fludarabine,Moderate,None,,,,none,,0.001
+H0111,acarbose,chlorpheniramine,,None,,,,none,,0.0
+H0112,pasireotide,posaconazole,Major,None,,,,none,,0.002
+H0113,itraconazole,osimertinib,Major,None,,,,none,,0.003
+H0114,arsenic trioxide,ponatinib,,None,,,,none,,0.002
+H0115,betamethasone,idarubicin,,None,,,,none,,0.001
+H0116,hydrocodone,lefamulin,Moderate,Major,"Risks of Concomitant Use or Discontinuation of Cytochrome P450 3A4 Inhibitors and Inducers Concomitant use of Hydrocodone Bitartrate and Acetaminophen Tablets with a CYP3A4 inhibitor, such as macrolide antibiotics (e.g., erythromycin), azole-antifungal agents (e.g., ketoconazole), and protease inhib",,hydrocodone#092f4694:DI0;hydrocodone#092f4694:W18,label,,0.002
+H0117,docetaxel,fluvoxamine,Moderate,None,,,,none,,0.003
+H0118,dasatinib,elagolix,Moderate,None,,,,none,,0.002
+H0119,upadacitinib,venetoclax,Major,None,,,,none,,0.002
+H0120,entrectinib,prednisone,,None,,,,none,,0.002
+H0121,carboplatin,levofloxacin,Minor,None,,,,none,,0.002
+H0122,chlorpromazine,clarithromycin,,None,,,,none,,0.003
+H0123,erythromycin,methotrexate,Moderate,None,,,,none,,0.002
+H0124,famotidine,nefazodone,,None,,,,none,,0.002
+H0125,adalimumab,iohexol,,None,,,,none,,0.002
+H0126,clostridium tetani toxoid antigen,dexamethasone,Moderate,None,,,,none,,0.001
+H0127,romidepsin,warfarin,Moderate,Moderate,7 DRUG INTERACTIONS Warfarin: Carefully monitor prothrombin time (PT) and International Normalized Ratio (INR) in patients receiving concurrent warfarin or coumarin derivatives.,,romidepsin#61894b77:DI0;romidepsin#61894b77:DI1,label,,0.001
+H0128,brigatinib,tucatinib,Major,None,,,,none,,0.001
+H0129,idelalisib,methylprednisolone,Major,None,,,,none,,0.001
+H0130,natalizumab,tioguanine,Major,None,,,,none,,0.002
+H0131,theophylline,triamcinolone,Moderate,None,,,,none,,0.001
+H0132,primaquine,triclabendazole,Moderate,None,,,,none,,0.001
+H0133,bexarotene,cenobamate,Minor,None,,,,none,,0.002
+H0134,heparin,hydroxychloroquine,,Moderate,"7.2 Platelet Inhibitors Drugs such as acetylsalicylic acid, dextran, phenylbutazone, ibuprofen, indomethacin, dipyridamole, hydroxychloroquine and others that interfere with platelet-aggregation reactions (the main hemostatic defense of heparinized patients) may induce bleeding and should be used wi",,heparin#0413f511:DI2,label,,0.001
+H0135,budesonide,ocrelizumab,Moderate,None,,,,none,,0.002
+H0136,denosumab,selpercatinib,,None,,,,none,,0.001
+H0137,enzalutamide,vemurafenib,Major,None,,,,none,,0.001
+H0138,cyclophosphamide,gefitinib,,None,,,,none,,0.001
+H0139,iloprost,ozanimod,Moderate,None,,,,none,,0.002
+H0140,natalizumab,osimertinib,Major,None,,,,none,,0.002
+H0141,dapsone,mitotane,Minor,None,,,,none,,0.001
+H0142,anagrelide,clemastine,,None,,,,none,,0.0
+H0143,alogliptin,metformin,,None,,,,none,,0.001
+H0144,lidocaine,primidone,Minor,None,,,,none,,0.0
+H0145,baricitinib,prednisone,Major,None,,,,none,,0.002
+H0146,canagliflozin,dasatinib,,None,,,,none,,0.002
+H0147,bosentan,clofarabine,Moderate,None,,,,none,,0.001
+H0148,bupropion,methylprednisolone,Major,None,,,,none,,0.002
+H0149,fedratinib,zafirlukast,,None,,,,none,,0.001
+H0150,metronidazole,primaquine,Minor,None,,,,none,,0.001
+H0151,cimetidine,hydrocodone,Major,None,,,,none,,0.002
+H0152,escitalopram,lapatinib,Major,None,,,,none,,0.002
+H0153,certolizumab pegol,ocrelizumab,Major,None,,,,none,,0.002
+H0154,iopamidol,ruxolitinib,,None,,,,none,,0.001
+H0155,citalopram,ivacaftor,Minor,None,,,,none,,0.002
+H0156,interferon beta-1a,rivaroxaban,,None,,,,none,,0.001
+H0157,enzalutamide,promethazine,Moderate,None,,,,none,,0.001
+H0158,dextromethorphan,escitalopram,Major,Major,"TABLE 6 Clinically Important Drug Interactions with Escitalopram Oxalate Monoamine Oxidase Inhibitors (MAOIs) Clinical Impact: Concomitant use of SSRIs, including escitalopram oxalate, and MAOIs increases the risk of serotonin syndrome.",,escitalopram#09894a38:DI0,label,,0.001
+H0159,disopyramide,romidepsin,Major,None,,,,none,,0.001
+H0160,brompheniramine,triptorelin,,None,,,,none,,0.0
+H0161,moxifloxacin,primaquine,Major,None,,,,none,,0.002
+H0162,everolimus,venlafaxine,,None,,,,none,,0.003
+H0163,glycopyrronium,paclitaxel,,None,,,,none,,0.001
+H0164,azathioprine,methadone,,None,,,,none,,0.003
+H0165,carbamazepine,dapsone,Minor,None,,,,none,,0.002
+H0166,anakinra,clostridium tetani toxoid antigen,Moderate,None,,,,none,,0.0
+H0167,bicalutamide,nilotinib,Major,None,,,,none,,0.001
+H0168,larotrectinib,nefazodone,Major,None,,,,none,,0.002
+H0169,bedaquiline,sertraline,,None,,,,none,,0.001
+H0170,flutamide,vinorelbine,,None,,,,none,,0.001
+H0171,bortezomib,metformin,Moderate,None,,,,none,,0.002
+H0172,canakinumab,tacrolimus,Moderate,None,,,,none,,0.001
+H0173,crizotinib,darolutamide,Minor,None,,,,none,,0.001
+H0174,docetaxel,gatifloxacin,Minor,None,,,,none,,0.001
+H0175,tramadol,vilanterol,Moderate,None,,,,none,,0.004
+H0176,alemtuzumab,brigatinib,Moderate,None,,,,none,,0.003
+H0177,denosumab,diphenhydramine,,None,,,,none,,0.001
+H0178,budesonide,formoterol,Minor,Moderate,"7 DRUG INTERACTIONS In clinical studies, concurrent administration of budesonide and formoterol fumarate dihydrate and other drugs, such as short-acting beta 2 -agonists, intranasal corticosteroids, and antihistamines/decongestants has not resulted in an increased frequency of adverse reactions.",,formoterol#0ce4cd21:DI0;formoterol#0ce4cd21:DI2;formoterol#0ce4cd21:DI3,label,,0.002
+H0179,eribulin,selpercatinib,Major,None,,,,none,,0.001
+H0180,ceritinib,doxepin,Major,None,,,,none,,0.001
+H0181,bisacodyl,osilodrostat,Moderate,None,,,,none,,0.0
+H0182,betamethasone,budesonide,,None,,,,none,,0.001
+H0183,bexarotene,tucatinib,Minor,None,,,,none,,0.001
+H0184,acetylsalicylic acid,phenytoin,Minor,None,,,,none,,0.001
+H0185,deflazacort,upadacitinib,Major,None,,,,none,,0.002
+H0186,crizotinib,fluvoxamine,Moderate,Major,"Avoid concomitant use of XALKORI with drugs that cause bradycardia (e.g., beta-blockers, non-dihydropyridine calcium channel blockers, clonidine, and digoxin) [see Warnings and Precautions (5.4) ] .",,crizotinib#2a51b0de:DI5;crizotinib#2a51b0de:WP11,label,,0.003
+H0187,cannabidiol,chloramphenicol,Minor,None,,,,none,,0.001
+H0188,lenvatinib,triptorelin,Moderate,None,,,,none,,0.001
+H0189,carvedilol,miconazole,,None,,,,none,,0.001
+H0190,betamethasone,terbutaline,Minor,None,,,,none,,0.001
+H0191,buprenorphine,tofacitinib,Moderate,None,,,,none,,0.003
+H0192,thioridazine,vandetanib,Major,None,,,,none,,0.002
+H0193,aripiprazole,moxifloxacin,,None,,,,none,,0.003
+H0194,escitalopram,nelarabine,,None,,,,none,,0.001
+H0195,iloprost,midostaurin,,None,,,,none,,0.0
+H0196,ketoconazole,nilutamide,Moderate,None,,,,none,,0.001
+H0197,docetaxel,pimozide,,Moderate,"In vivo studies showed that the exposure of docetaxel increased 2.2-fold when it was coadministered with ketoconazole, a potent inhibitor of CYP3A4.",,docetaxel#2c806400:DI0,label,,0.003
+H0198,celecoxib,pomalidomide,,None,,,,none,,0.002
+H0199,fluphenazine,oxytocin,Moderate,None,,,,none,,0.001
+H0200,candida albicans,diroximel,,None,,,,none,,0.001
+H0201,atazanavir,atropine,,None,,,,none,,0.003
+H0202,calaspargase pegol,ethanol,Moderate,None,,,,none,,0.0
+H0203,doxorubicin,ocrelizumab,Moderate,None,,,,none,,0.002
+H0204,clostridium tetani toxoid antigen,upadacitinib,Moderate,None,,,,none,,0.001
+H0205,fedratinib,meclizine,Moderate,None,,,,none,,0.001
+H0206,metronidazole,ozanimod,Minor,None,,,,none,,0.002
+H0207,cilostazol,tripelennamine,,None,,,,none,,0.0
+H0208,atazanavir,osilodrostat,Major,Moderate,"CYP3A4 and CYP2B6 Inducers Clinical Impact: Concomitant use of ISTURISA with strong CYP3A4 and/or CYP2B6 inducers (e.g., carbamazepine, rifampin, phenobarbital) may cause a decrease in osilodrostat concentration and may reduce the efficacy of ISTURISA [see Clinical Pharmacology (12.3) ] .",,osilodrostat#f3a5ec24:DI2,label,,0.003
+H0209,gatifloxacin,histrelin,Major,None,,,,none,,0.001
+H0210,carfilzomib,golimumab,Major,None,,,,none,,0.002
+H0211,golimumab,primaquine,Major,None,,,,none,,0.002
+H0212,ciprofloxacin,idelalisib,Moderate,None,,,,none,,0.002
+H0213,hydroxychloroquine,oliceridine,Major,None,,,,none,,0.002
+H0214,lumefantrine,mefloquine,Major,Moderate,"( 5.3 , 7.3 , 12.3 ) Mefloquine: If used immediately before treatment, monitor for decreased efficacy of Coartem Tablets and encourage food consumption.",,lumefantrine#7866ec19:DI0;lumefantrine#7866ec19:DI6;mefloquine#09716a24:DI4,label,,0.001
+H0215,bortezomib,lumacaftor,Major,None,,,,none,,0.002
+H0216,epoprostenol,tacrolimus,,None,,,,none,,0.001
+H0217,alpelisib,lenvatinib,,None,,,,none,,0.002
+H0218,hydrocodone,stiripentol,Major,None,,,,none,,0.002
+H0219,levofloxacin,nefazodone,,None,,,,none,,0.003
+H0220,doxylamine,nelarabine,,None,,,,none,,0.001
+H0221,cobicistat,fluconazole,Moderate,Major,"Coadministration of other drugs known to prolong the QT interval and which are metabolized via the enzyme CYP3A4 such as erythromycin, pimozide, and quinidine are contraindicated in patients receiving fluconazole.",,fluconazole#068623f9:CI0;fluconazole#068623f9:DI0;fluconazole#068623f9:DI1,label,,0.005
+H0222,darolutamide,duvelisib,Minor,None,,,,none,,0.001
+H0223,anagrelide,metronidazole,Minor,None,,,,none,,0.001
+H0224,dronedarone,peginterferon beta-1a,Moderate,None,,,,none,,0.001
+H0225,clomipramine,lorlatinib,,None,,,,none,,0.002
+H0226,arsenic trioxide,clozapine,Major,None,,,,none,,0.003
+H0227,prednisone,vilanterol,Minor,None,,,,none,,0.002
+H0228,alemtuzumab,cobimetinib,Moderate,None,,,,none,,0.003
+H0229,clofedanol,monomethyl,,None,,,,none,,0.001
+H0230,baricitinib,sertraline,,None,,,,none,,0.002
+H0231,asparaginase erwinia chrysanthemi,clozapine,,None,,,,none,,0.003
+H0232,ketoconazole,midostaurin,Major,Moderate,"Examples Boceprevir, clarithromycin, cobicistat, conivaptan, danoprevir and ritonavir, diltiazem, elvitegravir and ritonavir, grapefruit juice a , idelalisib, indinavir and ritonavir, itraconazole, ketoconazole, lopinavir and ritonavir, nefazodone, nelfinavir, paritaprevir and ritonavir and (ombitas",,midostaurin#11fa3fc9:DI4,label,,0.001
+H0233,iopamidol,peginterferon beta-1a,Major,None,,,,none,,0.001
+H0234,golimumab,topotecan,Major,None,,,,none,,0.002
+H0235,encorafenib,epinephrine,,None,,,,none,,0.001
+H0236,bedaquiline,heparin,,None,,,,none,,0.001
+H0237,dabrafenib,selpercatinib,Major,None,,,,none,,0.002
+H0238,enzalutamide,moxifloxacin,Major,None,,,,none,,0.001
+H0239,haloperidol,vinorelbine,,None,,,,none,,0.001
+H0240,clarithromycin,moxifloxacin,,Major,Avoid moxifloxacin tablets in patients with the following risk factors due to the lack of clinical experience with the drug in these patient populations: Known prolongation of the QT interval Ventricular arrhythmias including torsade de pointes because QT prolongation may lead to an increased risk f,,moxifloxacin#182ecd0f:WP14,label,,0.003
+H0241,edoxaban,pentoxifylline,Moderate,None,,,,none,,0.001
+H0242,calaspargase pegol,diroximel,,None,,,,none,,0.001
+H0243,busulfan,ciprofloxacin,Minor,None,,,,none,,0.002
+H0244,carvedilol,salicylic acid,Minor,None,,,,none,,0.001
+H0245,mefloquine,nilutamide,Moderate,None,,,,none,,0.001
+H0246,cladribine,ixabepilone,Major,None,,,,none,,0.002
+H0247,baricitinib,epirubicin,Major,None,,,,none,,0.002
+H0248,chlorpromazine,tripelennamine,Moderate,None,,,,none,,0.001
+H0249,encorafenib,regorafenib,Major,None,,,,none,,0.002
+H0250,famotidine,ponatinib,Minor,None,,,,none,,0.002
+H0251,bosutinib,escitalopram,Major,None,,,,none,,0.002
+H0252,etanercept,nifedipine,Moderate,None,,,,none,,0.002
+H0253,bosentan,hydrocodone,Major,None,,,,none,,0.002
+H0254,erythromycin,ruxolitinib,Minor,None,,,,none,,0.001
+H0255,chloroquine,tofacitinib,,None,,,,none,,0.002
+H0256,aprepitant,aripiprazole,Moderate,None,,,,none,,0.003
+H0257,candida albicans,cilostazol,,None,,,,none,,0.0
+H0258,asenapine,pasireotide,Major,None,,,,none,,0.002
+H0259,chlorpromazine,upadacitinib,,None,,,,none,,0.002
+H0260,lapatinib,tacrolimus,Moderate,None,,,,none,,0.002
+H0261,escitalopram,meclizine,Moderate,None,,,,none,,0.001
+H0262,bosutinib,candida albicans,Moderate,None,,,,none,,0.001
+H0263,fluconazole,metronidazole,Minor,None,,,,none,,0.002
+H0264,pentamidine,ziprasidone,Major,None,,,,none,,0.002
+H0265,ephedrine,nelarabine,,None,,,,none,,0.001
+H0266,acetylsalicylic acid,teriflunomide,Major,None,,,,none,,0.002
+H0267,cabazitaxel,dextromethorphan,,None,,,,none,,0.001
+H0268,ethanol,mitoxantrone,,None,,,,none,,0.001
+H0269,bupropion,carvedilol,Moderate,Moderate,"7.2 Hypotensive Agents Patients taking a β-blocker and a drug that can deplete catecholamines (e.g., reserpine and monoamine oxidase inhibitors) should be observed closely for signs of hypotension and/or severe bradycardia.",,carvedilol#010290af:DI3,label,,0.002
+H0270,hydrocortisone,lactobacillus acidophilus,Moderate,None,,,,none,,0.0
+H0271,anakinra,ibrutinib,Moderate,None,,,,none,,0.001
+H0272,certolizumab pegol,ponatinib,Major,None,,,,none,,0.003
+H0273,doxepin,miconazole,,None,,,,none,,0.0
+H0274,canagliflozin,morphine,,None,,,,none,,0.001
+H0275,chlorpromazine,cimetidine,Minor,None,,,,none,,0.001
+H0276,hydrocodone,procarbazine,Major,None,,,,none,,0.002
+H0277,itraconazole,pioglitazone,Minor,None,,,,none,,0.003
+H0278,buprenorphine,ozanimod,Major,Major,"Monoamine Oxidase Inhibitors (MAOIs) Clinical Impact: MAOI interactions with opioids may manifest as serotonin syndrome or opioid toxicity (e.g., respiratory depression, coma) [see Warnings and Precautions ( 5.2 )] Intervention: The use of buprenorphine transdermal system is not recommended for pati",,buprenorphine#1aae9b13:DI9;buprenorphine#1aae9b13:DI10,label,,0.003
+H0279,cobimetinib,fludarabine,,None,,,,none,,0.001
+H0280,asenapine,midostaurin,Moderate,None,,,,none,,0.002
+H0281,ixazomib,romidepsin,,None,,,,none,,0.001
+H0282,carfilzomib,ivosidenib,,None,,,,none,,0.001
+H0283,carvedilol,ticagrelor,Minor,None,,,,none,,0.001
+H0284,apalutamide,tocilizumab,,None,,,,none,,0.002
+H0285,canakinumab,thioridazine,,None,,,,none,,0.001
+H0286,abemaciclib,dabrafenib,Moderate,None,,,,none,,0.001
+H0287,glasdegib,larotrectinib,Moderate,None,,,,none,,0.001
+H0288,apixaban,gatifloxacin,,None,,,,none,,0.001
+H0289,clostridium tetani toxoid antigen,denosumab,,None,,,,none,,0.001
+H0290,arsenic trioxide,metronidazole,Minor,None,,,,none,,0.001
+H0291,lorlatinib,morphine,Moderate,None,,,,none,,0.001
+H0292,iopamidol,pegaspargase,,None,,,,none,,0.001
+H0293,lithium carbonate,mefloquine,Moderate,None,,,,none,,0.001
+H0294,mitotane,primidone,Minor,None,,,,none,,0.001
+H0295,clofedanol,nilotinib,,None,,,,none,,0.001
+H0296,isoprenaline,promethazine,Moderate,None,,,,none,,0.0
+H0297,bosentan,fluconazole,Moderate,Major,"(See CONTRAINDICATIONS and PRECAUTIONS .) Oral hypoglycemics: The effects of fluconazole on the pharmacokinetics of the sulfonylurea oral hypoglycemic agents tolbutamide, glipizide, and glyburide were evaluated in three placebo-controlled studies in normal volunteers.",,bosentan#540b6f6a:DI1;fluconazole#068623f9:DI9;fluconazole#068623f9:DI12,label,,0.002
+H0298,abiraterone,thioridazine,Major,Major,"Avoid co-administration of abiraterone acetate with substrates of CYP2D6 with a narrow therapeutic index (e.g., thioridazine).",,abiraterone#b36bff33:DI3,label,,0.001
+H0299,isoprenaline,ocrelizumab,,None,,,,none,,0.001
+H0300,canakinumab,quinine,,None,,,,none,,0.001
+H0301,anagrelide,asenapine,Major,None,,,,none,,0.002
+H0302,oxaliplatin,pasireotide,Major,None,,,,none,,0.001
+H0303,flurbiprofen,ixabepilone,,None,,,,none,,0.002
+H0304,denosumab,sipuleucel-t,,None,,,,none,,0.001
+H0305,duvelisib,treprostinil,,None,,,,none,,0.001
+H0306,darolutamide,ritonavir,Moderate,None,,,,none,,0.002
+H0307,ibrutinib,triptorelin,,None,,,,none,,0.001
+H0308,cladribine,clofedanol,,None,,,,none,,0.001
+H0309,interferon beta-1a,vilanterol,,None,,,,none,,0.002
+H0310,disopyramide,warfarin,Minor,None,,,,none,,0.001
+H0311,cilostazol,duvelisib,Major,None,,,,none,,0.001
+H0312,lenvatinib,nilotinib,Major,None,,,,none,,0.002
+H0313,cyproheptadine,pimozide,Moderate,None,,,,none,,0.001
+H0314,quinidine,rucaparib,Major,None,,,,none,,0.001
+H0315,olodaterol,osilodrostat,Moderate,None,,,,none,,0.001
+H0316,entrectinib,niraparib,Moderate,None,,,,none,,0.001
+H0317,docetaxel,prednisone,Minor,None,,,,none,,0.002
+H0318,citalopram,ivosidenib,Major,None,,,,none,,0.002
+H0319,carboplatin,macimorelin,,None,,,,none,,0.001
+H0320,chlorpheniramine,prasugrel,,None,,,,none,,0.001
+H0321,bortezomib,edoxaban,,None,,,,none,,0.001
+H0322,denosumab,stiripentol,,None,,,,none,,0.001
+H0323,carbamazepine,dextromethorphan,Moderate,None,,,,none,,0.002
+H0324,metronidazole,tramadol,Minor,None,,,,none,,0.003
+H0325,formoterol,olaparib,,None,,,,none,,0.002
+H0326,oxaliplatin,vemurafenib,Major,None,,,,none,,0.001
+H0327,abiraterone,ixazomib,,None,,,,none,,0.001
+H0328,dronedarone,methotrexate,Moderate,None,,,,none,,0.002
+H0329,cannabidiol,fluconazole,Minor,None,,,,none,,0.002
+H0330,inotuzumab ozogamicin,zafirlukast,,None,,,,none,,0.001
+H0331,rifampicin,temsirolimus,Major,Moderate,"7.1 Agents Inducing CYP3A Metabolism Co-administration of Temsirolimus injection with rifampin, a potent CYP3A4/5 inducer, had no significant effect on temsirolimus C max (maximum concentration) and AUC (area under the concentration versus the time curve) after intravenous administration, but decrea",,temsirolimus#1c207bed:DI1;temsirolimus#1c207bed:WP20;temsirolimus#1c207bed:WP21,label,,0.002
+H0332,clofarabine,etoposide,Moderate,None,,,,none,,0.001
+H0333,atazanavir,mepyramine,,None,,,,none,,0.002
+H0334,lefamulin,vinorelbine,Moderate,None,,,,none,,0.001
+H0335,brompheniramine,crizotinib,,None,,,,none,,0.001
+H0336,anakinra,duvelisib,Moderate,None,,,,none,,0.001
+H0337,asenapine,clarithromycin,Moderate,None,,,,none,,0.004
+H0338,somatotropin,venetoclax,Moderate,None,,,,none,,0.001
+H0339,fosphenytoin,lidocaine,Minor,None,,,,none,,0.001
+H0340,hydrocortisone,yellow fever vaccine,Major,None,,,,none,,0.0
+H0341,methylprednisolone,ritonavir,Major,Moderate,"Drugs that induce hepatic enzymes such as phenobarbital, phenytoin and rifampin may increase the clearance of methylprednisolone and may require increases in methylprednisolone dose to achieve the desired response.",,methylprednisolone#235ca8cf:DI0;ritonavir#3c811e3e:DI34,label,,0.002
+H0342,darolutamide,triptorelin,,None,,,,none,,0.001
+H0343,clomipramine,loperamide,Moderate,None,,,,none,,0.001
+H0344,acalabrutinib,duvelisib,Major,Major,"5.6 Hepatotoxicity, Including Drug-Induced Liver Injury Hepatotoxicity, including severe, life-threatening, and potentially fatal cases of drug-induced liver injury (DILI), has occurred in patients treated with Bruton tyrosine kinase inhibitors, including CALQUENCE.",,acalabrutinib#dd4835ef:WP10,label,,0.001
+H0345,etanercept,ivosidenib,,None,,,,none,,0.002
+H0346,ketoconazole,metronidazole,Minor,None,,,,none,,0.001
+H0347,infliximab,vinorelbine,Major,None,,,,none,,0.002
+H0348,cabozantinib,deferasirox,Major,None,,,,none,,0.002
+H0349,ivosidenib,vemurafenib,Major,None,,,,none,,0.001
+H0350,glasdegib,ixabepilone,,None,,,,none,,0.001
+H0351,atropine,pazopanib,,None,,,,none,,0.002
+H0352,etoposide,vinorelbine,Moderate,None,,,,none,,0.001
+H0353,everolimus,ibrutinib,Moderate,None,,,,none,,0.002
+H0354,clostridium tetani toxoid antigen,epirubicin,Moderate,None,,,,none,,0.001
+H0355,betamethasone,lorlatinib,Moderate,None,,,,none,,0.001
+H0356,clemastine,vandetanib,,None,,,,none,,0.001
+H0357,ivosidenib,repaglinide,Moderate,None,,,,none,,0.001
+H0358,bicalutamide,escitalopram,Major,None,,,,none,,0.001
+H0359,ixabepilone,triamcinolone,,None,,,,none,,0.001
+H0360,cannabidiol,promethazine,Moderate,None,,,,none,,0.001
+H0361,deferiprone,epirubicin,Major,None,,,,none,,0.001
+H0362,certolizumab pegol,vincristine,Major,None,,,,none,,0.001
+H0363,haloperidol,iloprost,,None,,,,none,,0.001
+H0364,mefloquine,ritonavir,Minor,Moderate,"Other Antimalarial Drugs Concomitant administration of mefloquine and other related antimalarial compounds (e.g., quinine, quinidine and chloroquine) may produce electrocardiographic abnormalities and increase the risk of convulsions (see WARNINGS ).",,mefloquine#09716a24:DI1;mefloquine#09716a24:DI5;mefloquine#09716a24:W1,label,,0.003
+H0365,prednisolone,salbutamol,Minor,None,,,,none,,0.001
+H0366,cimetidine,hydrocortisone,,None,,,,none,,0.0
+H0367,encorafenib,haloperidol,Major,None,,,,none,,0.001
+H0368,hydroxychloroquine,methotrexate,Minor,Moderate,7.5 Methotrexate Concomitant use of hydroxychloroquine sulfate and methotrexate may increase the incidence of adverse reactions.,,hydroxychloroquine#7e09aeca:DI5,label,,0.002
+H0369,apixaban,ibrutinib,Major,None,,,,none,,0.001
+H0370,cyclophosphamide,ofloxacin,Minor,None,,,,none,,0.001
+H0371,bicalutamide,magnesium,Moderate,None,,,,none,,0.0
+H0372,deferasirox,sunitinib,Moderate,None,,,,none,,0.002
+H0373,ceritinib,clarithromycin,Major,None,,,,none,,0.003
+H0374,ixabepilone,voriconazole,Moderate,None,,,,none,,0.002
+H0375,fluconazole,mycophenolic acid,,None,,,,none,,0.002
+H0376,budesonide,erythromycin,Moderate,None,,,,none,,0.001
+H0377,baricitinib,teriflunomide,Major,None,,,,none,,0.002
+H0378,atazanavir,flutamide,Minor,None,,,,none,,0.002
+H0379,cimetidine,darolutamide,Minor,None,,,,none,,0.0
+H0380,certolizumab pegol,fingolimod,Major,None,,,,none,,0.003
+H0381,citalopram,palbociclib,Minor,Moderate,"The dose of the sensitive CYP3A substrate with a narrow therapeutic index (e.g., alfentanil, cyclosporine, dihydroergotamine, ergotamine, everolimus, fentanyl, pimozide, quinidine, sirolimus, and tacrolimus) may need to be reduced, as IBRANCE may increase its exposure [see Clinical Pharmacology (12.",,palbociclib#89a142d5:DI4,label,,0.001
+H0382,dapsone,ixabepilone,Moderate,None,,,,none,,0.001
+H0383,aminophylline,roflumilast,Minor,None,,,,none,,0.001
+H0384,asparaginase erwinia chrysanthemi,clofedanol,,None,,,,none,,0.0
+H0385,amitriptyline,ethinylestradiol,Minor,None,,,,none,,0.002
+H0386,romidepsin,zidovudine,Moderate,None,,,,none,,0.001
+H0387,paclitaxel,selpercatinib,Moderate,None,,,,none,,0.001
+H0388,erythromycin,vilanterol,Moderate,None,,,,none,,0.002
+H0389,chlorpromazine,magnesium carbonate,Minor,None,,,,none,,0.001
+H0390,fingolimod,levocetirizine,,None,,,,none,,0.002
+H0391,ibritumomab tiuxetan,prasugrel,Major,None,,,,none,,0.001
+H0392,apixaban,ticagrelor,Major,None,,,,none,,0.001
+H0393,cyclosporine,duvelisib,Moderate,None,,,,none,,0.003
+H0394,irinotecan,upadacitinib,Major,None,,,,none,,0.002
+H0395,cladribine,ixazomib,Major,None,,,,none,,0.002
+H0396,posaconazole,ruxolitinib,Major,None,,,,none,,0.002
+H0397,doxepin,rifampicin,Minor,None,,,,none,,0.001
+H0398,enzalutamide,metronidazole,Minor,None,,,,none,,0.001
+H0399,formoterol,midostaurin,Moderate,None,,,,none,,0.002
+H0400,aminophylline,amiodarone,Moderate,None,,,,none,,0.002
+H0401,epirubicin,romidepsin,Moderate,None,,,,none,,0.001
+H0402,histrelin,osimertinib,Major,None,,,,none,,0.001
+H0403,entrectinib,hydrocodone,Moderate,None,,,,none,,0.002
+H0404,chloroquine,zidovudine,Moderate,None,,,,none,,0.001
+H0405,fostamatinib,sirolimus,Moderate,None,,,,none,,0.002
+H0406,bosutinib,ixazomib,,None,,,,none,,0.001
+H0407,lidocaine,teriflunomide,Minor,None,,,,none,,0.001
+H0408,arsenic trioxide,thioridazine,Major,None,,,,none,,0.001
+H0409,diroximel,fingolimod,Major,None,,,,none,,0.002
+H0410,gatifloxacin,nilutamide,Major,None,,,,none,,0.0
+H0411,pazopanib,siponimod,Major,None,,,,none,,0.003
+H0412,metronidazole,sunitinib,Minor,None,,,,none,,0.001
+H0413,lumacaftor,oliceridine,Major,None,,,,none,,0.002
+H0414,everolimus,leflunomide,Major,None,,,,none,,0.002
+H0415,bupropion,diphenhydramine,Moderate,None,,,,none,,0.001
+H0416,iloprost,ivacaftor,,None,,,,none,,0.001
+H0417,cabazitaxel,itraconazole,Moderate,Major,Axitinib Bosutinib Cabazitaxel Cabozantinib Ceritinib Cobimetinib a Crizotinib Dabrafenib Dasatinib Docetaxel Ibrutinib Lapatinib Nilotinib Olaparib a Pazopanib Sunitinib Trabectedin Trastuzumab-emtansine Vinca alkaloids Avoid use during and 2 weeks after itraconazole treatment.,,cabazitaxel#de3d9c26:DI1;itraconazole#43ded1aa:DI10,label,,0.003
+H0418,olaparib,yellow fever vaccine,Major,None,,,,none,,0.001
+H0419,ozanimod,prednisolone,Major,None,,,,none,,0.002
+H0420,codeine,diltiazem,Moderate,None,,,,none,,0.003
+H0421,carvedilol,promethazine,Moderate,None,,,,none,,0.001
+H0422,clemastine,fluphenazine,Moderate,None,,,,none,,0.0
+H0423,deferasirox,iloprost,Major,None,,,,none,,0.001
+H0424,deferasirox,quinine,Moderate,Moderate,"Closely monitor patients for signs of reduced effectiveness when deferasirox is administered with drugs metabolized by CYP3A4 (e.g., alfentanil, aprepitant, budesonide, buspirone, conivaptan, cyclosporine, darifenacin, darunavir, dasatinib, dihydroergotamine, dronedarone, eletriptan, eplerenone, erg",,deferasirox#1f9f1a69:DI3,label,,0.002
+H0425,etanercept,nefazodone,,None,,,,none,,0.003
+H0426,fingolimod,varicella zoster vaccine,Major,None,,,,none,,0.002
+H0427,certolizumab pegol,dabrafenib,,None,,,,none,,0.002
+H0428,cimetidine,levocetirizine,,Moderate,"7.1 Antipyrine, Azithromycin, Cimetidine, Erythromycin, Ketoconazole, Theophylline, and Pseudoephedrine Pharmacokinetic interaction studies performed with racemic cetirizine demonstrated that cetirizine did not interact with antipyrine, pseudoephedrine, erythromycin, azithromycin, ketoconazole, and ",,levocetirizine#163dcce7:DI1,label,,0.0
+H0429,baricitinib,imatinib,Major,None,,,,none,,0.002
+H0430,nelarabine,ruxolitinib,Moderate,None,,,,none,,0.001
+H0431,mitoxantrone,tacrolimus,Moderate,None,,,,none,,0.002
+H0432,gilteritinib,thioridazine,Major,None,,,,none,,0.001
+H0433,entrectinib,ritonavir,Major,None,,,,none,,0.003
+H0434,canakinumab,tofacitinib,Major,None,,,,none,,0.002
+H0435,bosentan,irinotecan,Moderate,None,,,,none,,0.002
+H0436,abiraterone,ethanol,,None,,,,none,,0.001
+H0437,cimetidine,primidone,Minor,None,,,,none,,0.0
+H0438,etravirine,peginterferon beta-1a,,None,,,,none,,0.002
+H0439,medroxyprogesterone,pioglitazone,Minor,None,,,,none,,0.001
+H0440,cobicistat,ziprasidone,Minor,Moderate,7.4 Pharmacokinetic Interactions Carbamazepine Carbamazepine is an inducer of CYP3A4; administration of 200 mg twice daily for 21 days resulted in a decrease of approximately 35% in the AUC of ziprasidone.,,ziprasidone#396cb4a6:DI6,label,,0.005
+H0441,chloroquine,lithium carbonate,Major,None,,,,none,,0.002
+H0442,arsenic trioxide,histrelin,Major,None,,,,none,,0.001
+H0443,cabazitaxel,triclabendazole,,None,,,,none,,0.001
+H0444,clarithromycin,isoprenaline,Moderate,None,,,,none,,0.002
+H0445,clopidogrel,selexipag,Moderate,Moderate,"7 DRUG INTERACTIONS Moderate CYP2C8 inhibitors (e.g., clopidogrel, deferasirox and teriflunomide) increase exposure to the active metabolite of selexipag.",,selexipag#c604e181:DI0;selexipag#c604e181:DI1,label,,0.001
+H0446,bupropion,interferon beta-1a,Major,None,,,,none,,0.002
+H0447,cilostazol,pazopanib,Major,None,,,,none,,0.002
+H0448,ketoconazole,ticagrelor,Major,Major,"Avoid use of strong inhibitors of CYP3A (e.g., ketoconazole, itraconazole, voriconazole, clarithromycin, nefazodone, ritonavir, saquinavir, nelfinavir, indinavir, atazanavir and telithromycin) [see Clinical Pharmacology (12.3) ].",,ticagrelor#2c59ea45:DI0;ticagrelor#2c59ea45:DI1;ticagrelor#2c59ea45:DI4,label,,0.001
+H0449,midostaurin,vandetanib,Major,None,,,,none,,0.001
+H0450,ciprofloxacin,clofarabine,Minor,None,,,,none,,0.002
+H0451,dasatinib,golimumab,Major,None,,,,none,,0.002
+H0452,bupropion,vilanterol,,Moderate,( 7.1 ) • Monoamine oxidase inhibitors and tricyclic antidepressants: Use with extreme caution.,,vilanterol#3a761487:DI0;vilanterol#3a761487:DI2,label,,0.003
+H0453,bicalutamide,ruxolitinib,Minor,None,,,,none,,0.001
+H0454,dronedarone,pasireotide,Major,Moderate,"( 5.2 , 7.1 ) Cyclosporine: Consider additional monitoring.",,pasireotide#a0aad470:DI0;pasireotide#a0aad470:DI2,label,,0.002
+H0455,idelalisib,levofloxacin,Moderate,None,,,,none,,0.002
+H0456,acetylsalicylic acid,meclizine,,None,,,,none,,0.0
+H0457,doxorubicin,ustekinumab,Moderate,None,,,,none,,0.001
+H0458,heparin,ibritumomab tiuxetan,Major,None,,,,none,,0.001
+H0459,clemastine,ziprasidone,Moderate,None,,,,none,,0.002
+H0460,encorafenib,pazopanib,Moderate,None,,,,none,,0.002
+H0461,canakinumab,ibritumomab tiuxetan,Moderate,None,,,,none,,0.001
+H0462,gatifloxacin,mitoxantrone,Minor,None,,,,none,,0.001
+H0463,ribociclib,vemurafenib,Major,None,,,,none,,0.001
+H0464,candida albicans,fluphenazine,,None,,,,none,,0.0
+H0465,cabazitaxel,cenobamate,Moderate,None,,,,none,,0.002
+H0466,ixabepilone,lactobacillus acidophilus,Moderate,None,,,,none,,0.001
+H0467,histrelin,vilanterol,Moderate,None,,,,none,,0.002
+H0468,epirubicin,metronidazole,Minor,None,,,,none,,0.001
+H0469,cyclophosphamide,roflumilast,Moderate,None,,,,none,,0.001
+H0470,deferasirox,larotrectinib,Moderate,None,,,,none,,0.002
+H0471,ceritinib,sunitinib,Major,None,,,,none,,0.002
+H0472,clotrimazole,lactobacillus acidophilus,,None,,,,none,,0.0
+H0473,cobicistat,escitalopram,Minor,Major,"Alpha 1-adrenoreceptor antagonist: alfuzosin Antianginal: ranolazine Antiarrhythmic: dronedarone Anticonvulsants: carbamazepine, phenobarbital, phenytoin Anti-gout: colchicine Antimycobacterial: rifampin Antineoplastics: irinotecan These contraindications apply only to TYBOST coadministered with ata",,cobicistat#3784c35c:CI1;cobicistat#3784c35c:DI27;escitalopram#09894a38:CI1,label,,0.003
+H0474,cyclosporine,prednisone,Moderate,Moderate,Cyclosporine Increased activity of both cyclosporine and corticosteroids may occur when the two are used concurrently.,,prednisone#0062fcc7:DI3;prednisone#0062fcc7:DI11,label,,0.003
+H0475,magnesium carbonate,tacrolimus,Minor,None,,,,none,,0.001
+H0476,daunorubicin,fingolimod,Major,None,,,,none,,0.002
+H0477,aldesleukin,tofacitinib,Major,None,,,,none,,0.002
+H0478,brentuximab vedotin,entrectinib,Moderate,None,,,,none,,0.002
+H0479,arsenic trioxide,lithium carbonate,Major,None,,,,none,,0.002
+H0480,clofedanol,primaquine,,None,,,,none,,0.001
+H0481,oliceridine,ozanimod,Major,None,,,,none,,0.003
+H0482,celecoxib,triamcinolone,Moderate,None,,,,none,,0.002
+H0483,chloramphenicol,peginterferon beta-1a,,None,,,,none,,0.001
+H0484,bexarotene,ribociclib,Moderate,None,,,,none,,0.001
+H0485,docetaxel,ibritumomab tiuxetan,,None,,,,none,,0.002
+H0486,coccidioides immitis spherule,nelarabine,Moderate,None,,,,none,,0.001
+H0487,carbinoxamine,diclofenac,,None,,,,none,,0.002
+H0488,carboplatin,carfilzomib,Moderate,None,,,,none,,0.001
+H0489,bexarotene,fluconazole,Minor,None,,,,none,,0.002
+H0490,clopidogrel,phenytoin,Minor,None,,,,none,,0.002
+H0491,coccidioides immitis spherule,enzalutamide,,None,,,,none,,0.001
+H0492,osimertinib,phenobarbital,Major,None,,,,none,,0.001
+H0493,acarbose,celecoxib,,None,,,,none,,0.002
+H0494,pazopanib,tamoxifen,Moderate,None,,,,none,,0.002
+H0495,brentuximab vedotin,procarbazine,,None,,,,none,,0.001
+H0496,hydrocortisone,imatinib,Moderate,None,,,,none,,0.001
+H0497,histrelin,selpercatinib,Major,None,,,,none,,0.001
+H0498,ethinylestradiol,phenobarbital,Major,None,,,,none,,0.002
+H0499,celecoxib,oliceridine,Moderate,None,,,,none,,0.003
+H0500,acalabrutinib,acarbose,,None,,,,none,,0.001
+H0501,daunorubicin,escitalopram,Major,None,,,,none,,0.001
+H0502,darolutamide,tioguanine,,None,,,,none,,0.001
+H0503,cimetidine,ethanol,Minor,None,,,,none,,0.0
+H0504,inotuzumab ozogamicin,metronidazole,Minor,None,,,,none,,0.001
+H0505,formoterol,goserelin,Moderate,None,,,,none,,0.002
+H0506,glyburide,somatotropin,Moderate,None,,,,none,,0.001
+H0507,bosutinib,clemastine,,None,,,,none,,0.001
+H0508,clofarabine,gatifloxacin,Minor,None,,,,none,,0.001
+H0509,fosphenytoin,tacrolimus,Major,Moderate,"Phenytoin when given with the combination of fosamprenavir and ritonavir may increase the concentration of amprenavir Calcium channel blockers Nifedipine, nimodipine, nisoldipine, verapamil Other Albendazole (decreases active metabolite), chlorpropamide, clozapine, cyclosporine, digoxin, disopyramid",,fosphenytoin#519a44e3:DI10,label,,0.002
+H0510,degarelix,monomethyl,,None,,,,none,,0.001
+H0511,natalizumab,romidepsin,Major,None,,,,none,,0.001
+H0512,famotidine,fosphenytoin,Moderate,Moderate,"Concomitant administration of famotidine for oral suspension with dasatinib, delavirdine mesylate, cefditoren, and fosamprenavir is not recommended.",,famotidine#04aaf296:DI1,label,,0.001
+H0513,ethinylestradiol,zidovudine,Minor,None,,,,none,,0.002
+H0514,lumefantrine,metronidazole,Minor,Moderate,"Drugs that Induce CYP450 Enzymes The simultaneous administration of drugs that induce microsomal liver enzymes, such as phenytoin or phenobarbital, may accelerate the elimination of metronidazole, resulting in reduced plasma levels; impaired clearance of phenytoin has also been reported.",,metronidazole#02046a22:DI4,label,,0.001
+H0515,epinephrine,posaconazole,,None,,,,none,,0.002
+H0516,efavirenz,ticagrelor,Moderate,None,,,,none,,0.002
+H0517,famotidine,toremifene,Moderate,None,,,,none,,0.001
+H0518,clopidogrel,interferon beta-1b,,None,,,,none,,0.001
+H0519,haloperidol,irinotecan,,None,,,,none,,0.001
+H0520,bosentan,selexipag,,None,,,,none,,0.001
+H0521,acalabrutinib,apixaban,Major,None,,,,none,,0.001
+H0522,fludarabine,quetiapine,,None,,,,none,,0.003
+H0523,mitoxantrone,upadacitinib,Major,None,,,,none,,0.002
+H0524,ivosidenib,tucatinib,Moderate,None,,,,none,,0.001
