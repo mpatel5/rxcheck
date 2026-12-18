@@ -8,7 +8,7 @@ Built for [AI for Medicine: A Global Student Hackathon on the Future of Care](ht
 
 ## Results
 
-_Filled in from `results/<run>/heldout/summary.md` after the held-out run._
+_Status: held-out evaluation designed and frozen (seed 20261204); results in progress. The table is filled in from `results/<run>/heldout/summary.md` after the held-out run._
 
 | Metric | keyword | openrx_rules | llm_only | rxcheck |
 |---|---|---|---|---|
