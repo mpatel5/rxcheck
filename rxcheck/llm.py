@@ -15,7 +15,7 @@ class LLM:
         if not self.model:
             raise ValueError("No model set: put llm.model in the config or export RXCHECK_MODEL")
         cfg["model"] = self.model  # so results files record it
-        self.temperature = cfg.get("temperature", 0)
+
         self.max_tokens = cfg.get("max_tokens", 600)
         self.prompt_version = cfg.get("prompt_version", "p1")
         self.cache = DiskCache(cache_dir, f"llm_{self.model}_{self.prompt_version}")
@@ -30,14 +30,14 @@ class LLM:
         return self._client
 
     def complete(self, system: str, user: str) -> str:
-        key = json.dumps([system, user, self.temperature, self.max_tokens])
+        key = json.dumps([system, user, self.max_tokens])
 
         def call():
             msg = self.client.messages.create(
                 model=self.model,
                 system=system,
                 messages=[{"role": "user", "content": user}],
-                temperature=self.temperature,
+
                 max_tokens=self.max_tokens,
             )
             return "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
