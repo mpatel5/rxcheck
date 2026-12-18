@@ -29,3 +29,15 @@ def test_confusion_has_all_classes():
     c = confusion(pd.Series(["Major"]), pd.Series(["None"]))
     assert list(c.index) == ["Major", "Moderate", "Minor", "None"]
     assert c.loc["Major", "None"] == 1
+
+
+def test_load_split_keeps_none_label(tmp_path):
+    """A plain read_csv turns the "None" class into NaN, which the metrics then
+    score as a true interaction. Guard the loader against that regression."""
+    from rxcheck.evaluate import load_split
+
+    p = tmp_path / "dev.csv"
+    p.write_text("drug_a,drug_b,severity\nwarfarin,fluconazole,Major\naspirin,loratadine,None\n")
+    df = load_split(p)
+    assert list(df["severity"]) == ["Major", "None"]
+    assert (df["severity"] == "None").sum() == 1

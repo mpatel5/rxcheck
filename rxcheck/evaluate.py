@@ -60,6 +60,18 @@ def summarize(metrics: dict, cfg: dict, split: str) -> str:
     return "\n".join(lines) + "\n"
 
 
+def load_split(path: Path) -> pd.DataFrame:
+    """Read a split CSV, keeping the severity label "None" as a string.
+
+    "None" is one of pandas' default NA strings, so a plain read_csv turns the
+    non-interacting class into NaN. The metrics count anything that is not the
+    string "None" as a positive, so that silently reclassifies every negative
+    pair as a true interaction: specificity becomes undefined and any-interaction
+    sensitivity is divided by an inflated denominator.
+    """
+    return pd.read_csv(path, keep_default_na=False)
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="configs/default.yaml")
@@ -70,7 +82,7 @@ def main(argv: list[str] | None = None) -> None:
     args = ap.parse_args(argv)
 
     cfg = load_config(args.config)
-    pairs = pd.read_csv(Path(cfg["paths"]["splits_dir"]) / f"{args.split}.csv")
+    pairs = load_split(Path(cfg["paths"]["splits_dir"]) / f"{args.split}.csv")
     if args.limit:
         pairs = pairs.head(args.limit)
     out = Path(cfg["paths"]["results_dir"]) / cfg["run_name"] / args.split
