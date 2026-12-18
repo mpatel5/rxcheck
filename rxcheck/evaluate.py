@@ -45,11 +45,23 @@ def run_system(system: S.System, pairs: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def error_count(preds: pd.DataFrame) -> int:
+    """Number of pairs where the system raised instead of answering.
+
+    The systems catch exceptions and fall back to a "None" prediction, so a
+    total outage is otherwise indistinguishable from a system that confidently
+    finds no interactions.
+    """
+    if "error" not in preds:
+        return 0
+    return int(preds["error"].astype("string").fillna("").str.strip().ne("").sum())
+
+
 def fmt(m: dict) -> str:
     return f"{m['point']:.2f} [{m['lo']:.2f}, {m['hi']:.2f}]"
 
 
-def summarize(metrics: dict, cfg: dict, split: str) -> str:
+def summarize(metrics: dict, cfg: dict, split: str, errors: dict[str, int] | None = None) -> str:
     names = list(metrics)
     lines = [f"Run `{cfg['run_name']}` · split `{split}` · n = {metrics[names[0]]['n']['point']} pairs · "
              f"model `{cfg['llm']['model']}` · prompt `{cfg['llm']['prompt_version']}` · seed {cfg['seed']} · "
@@ -57,6 +69,13 @@ def summarize(metrics: dict, cfg: dict, split: str) -> str:
              "", "| Metric | " + " | ".join(names) + " |", "|---" * (len(names) + 1) + "|"]
     for key, label in ROWS:
         lines.append(f"| {label} | " + " | ".join(fmt(metrics[n][key]) for n in names) + " |")
+    if errors is not None:
+        total = int(metrics[names[0]]["n"]["point"])
+        lines.append("| Failed calls | " + " | ".join(f"{errors.get(n, 0)}/{total}" for n in names) + " |")
+        broken = [n for n in names if errors.get(n, 0) > total * 0.05]
+        if broken:
+            lines += ["", f"**WARNING: {', '.join(broken)} failed on more than 5% of pairs. "
+                          f"Those columns score failures as \"None\" and are not valid results.**"]
     return "\n".join(lines) + "\n"
 
 
@@ -89,12 +108,13 @@ def main(argv: list[str] | None = None) -> None:
     out.mkdir(parents=True, exist_ok=True)
 
     res = Resources(cfg["paths"]["cache_dir"], cfg["retrieval"]["use_drug_classes"], offline=args.offline)
-    metrics, confusions = {}, {}
+    metrics, confusions, errors = {}, {}, {}
     for name in args.systems.split(","):
         system = S.build(name.strip(), cfg, res)
         print(f"running {system.name} on {len(pairs)} pairs ...")
         preds = run_system(system, pairs)
         preds.to_csv(out / f"{system.name}_predictions.csv", index=False)
+        errors[system.name] = error_count(preds)
         metrics[system.name] = bootstrap(preds["true"], preds["pred_severity"],
                                          cfg["eval"]["bootstrap_iterations"], cfg["eval"]["ci"], cfg["seed"])
         confusions[system.name] = confusion(preds["true"], preds["pred_severity"]).to_dict()
@@ -103,7 +123,7 @@ def main(argv: list[str] | None = None) -> None:
 
     (out / "metrics.json").write_text(json.dumps({"config": {k: v for k, v in cfg.items() if k != "_path"},
                                                   "metrics": metrics, "confusion": confusions}, indent=2))
-    summary = summarize(metrics, cfg, args.split)
+    summary = summarize(metrics, cfg, args.split, errors)
     (out / "summary.md").write_text(summary)
     print(summary)
 

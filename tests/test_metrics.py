@@ -41,3 +41,23 @@ def test_load_split_keeps_none_label(tmp_path):
     df = load_split(p)
     assert list(df["severity"]) == ["Major", "None"]
     assert (df["severity"] == "None").sum() == 1
+
+
+def test_error_count_and_warning_row():
+    """A run where every call failed must not render as a clean 0.00 score."""
+    import pandas as pd
+
+    from rxcheck.evaluate import ROWS, error_count, summarize
+
+    clean = pd.DataFrame({"error": ["", "", ""]})
+    broken = pd.DataFrame({"error": ["401 Invalid bearer token", "", "401 Invalid bearer token"]})
+    assert error_count(clean) == 0
+    assert error_count(broken) == 2
+
+    m = {"point": 0.0, "lo": 0.0, "hi": 0.0}
+    metrics = {"llm_only": {key: dict(m) for key, _ in ROWS}}
+    metrics["llm_only"]["n"] = {"point": 3, "lo": 3, "hi": 3}
+    out = summarize(metrics, {"run_name": "t", "llm": {"model": "m", "prompt_version": "p"},
+                              "seed": 1, "eval": {"ci": 0.95}}, "dev", {"llm_only": 3})
+    assert "| Failed calls | 3/3 |" in out
+    assert "WARNING" in out
