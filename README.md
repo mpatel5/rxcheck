@@ -23,7 +23,21 @@ Reproduce with `rxcheck-eval --split heldout`; raw output in
 | Macro-F1 (4 classes) | 0.14 [0.12, 0.16] | 0.16 [0.14, 0.19] | 0.45 [0.41, 0.49] | **0.46** [0.41, 0.50] |
 | Failed calls | 0/525 | 0/525 | 9/525 | 13/525 |
 
-Alert burden on Synthea patients is reported separately by `rxcheck-burden`.
+### Alert burden
+
+50 Synthea patients on 5+ active medications, median 6 medications (15 possible
+pairs per patient). Reproduce with `rxcheck-burden`.
+
+| System | Alerts per patient | Major alerts per patient |
+|---|---|---|
+| openrx_rules | 1.88 | 0.58 |
+| rxcheck | **11.46** | 0.68 |
+
+RxCheck flags 11.46 of the 15 pairs in a median chart, roughly three quarters
+of every drug pair a patient is on, while surfacing no more Major
+interactions than the rules baseline (0.68 vs 0.58). The extra ten alerts per
+patient are Moderate and Minor. This is the specificity number in clinical
+terms, and it is the mechanism by which decision support gets switched off.
 
 ### What the numbers show
 
@@ -51,7 +65,8 @@ Alert burden on Synthea patients is reported separately by `rxcheck-burden`.
 
 4. **Neither family is deployable alone.** Label matching almost never fires;
    the LLM fires constantly. Even at 0.60, specificity means two of every five
-   safe pairs still raise an alert.
+   safe pairs still raise an alert, which the alert-burden table turns into
+   about twelve alerts on a routine six-drug chart.
 
 ### Known limitations of this run
 
