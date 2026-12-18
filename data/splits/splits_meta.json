@@ -1,0 +1,17 @@
+{
+  "seed": 20261204,
+  "heldout_counts": {
+    "Major": 150,
+    "Moderate": 150,
+    "None": 150,
+    "Minor": 75
+  },
+  "dev_counts": {
+    "None": 30,
+    "Major": 30,
+    "Moderate": 30,
+    "Minor": 15
+  },
+  "n_ddinter_pairs": 106742,
+  "n_conflicting_pairs": 863
+}

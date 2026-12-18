@@ -1,0 +1,526 @@
+pair_id,drug_a,drug_b,true,pred_severity,mechanism,action,citations,evidence,error,seconds
+H0000,metronidazole,moxifloxacin,Minor,None,,,,none,,0.002
+H0001,macimorelin,metronidazole,Minor,None,,,,none,,0.0
+H0002,hydroxychloroquine,methadone,Major,None,,,,none,,0.003
+H0003,etravirine,ixazomib,Moderate,None,,,,none,,0.004
+H0004,deferasirox,flutamide,Moderate,None,,,,none,,0.002
+H0005,loperamide,nefazodone,Major,None,,,,none,,0.002
+H0006,diphenhydramine,peginterferon beta-1a,None,None,,,,none,,0.001
+H0007,cyclophosphamide,fludarabine,None,None,,,,none,,0.002
+H0008,crizotinib,toremifene,Major,None,,,,none,,0.001
+H0009,lefamulin,macimorelin,Major,None,,,,none,,0.0
+H0010,brimonidine,etanercept,None,None,,,,none,,0.002
+H0011,salbutamol,triamcinolone,Minor,None,,,,none,,0.001
+H0012,hydrocodone,salmeterol,None,None,,,,none,,0.005
+H0013,doxepin,famotidine,Moderate,None,,,,none,,0.001
+H0014,lapatinib,venetoclax,Major,None,,,,none,,0.002
+H0015,flutamide,pimozide,Major,None,,,,none,,0.001
+H0016,cobimetinib,itraconazole,Major,Major,,,cobimetinib#c387579e:DI1;itraconazole#43ded1aa:DI10,label,,0.003
+H0017,brimonidine,loperamide,Moderate,None,,,,none,,0.0
+H0018,gefitinib,sodium,None,None,,,,none,,0.003
+H0019,deflazacort,etanercept,Major,None,,,,none,,0.001
+H0020,talazoparib,topotecan,Moderate,None,,,,none,,0.002
+H0021,deferasirox,imatinib,Moderate,None,,,,none,,0.003
+H0022,efavirenz,pentamidine,Major,None,,,,none,,0.003
+H0023,cobicistat,methylprednisolone,Major,Moderate,,,cobicistat#3784c35c:DI29,label,,0.002
+H0024,doxorubicin,triptorelin,Moderate,None,,,,none,,0.001
+H0025,darolutamide,fluconazole,Minor,None,,,,none,,0.002
+H0026,ifosfamide,primaquine,None,None,,,,none,,0.002
+H0027,ibrutinib,pomalidomide,None,None,,,,none,,0.002
+H0028,rifampicin,tacrolimus,Major,Moderate,,,rifampin#0391f1e1:DI6;tacrolimus#0addf3f5:DI4;tacrolimus#0addf3f5:WP18,label,,0.003
+H0029,miconazole,repaglinide,Moderate,None,,,,none,,0.001
+H0030,lorlatinib,ritonavir,Major,None,,,,none,,0.003
+H0031,arsenic trioxide,cisplatin,Major,None,,,,none,,0.002
+H0032,canagliflozin,olodaterol,Moderate,None,,,,none,,0.003
+H0033,baricitinib,rilonacept,Major,None,,,,none,,0.002
+H0034,cyclosporine,vemurafenib,Minor,None,,,,none,,0.003
+H0035,busulfan,levocetirizine,None,None,,,,none,,0.001
+H0036,idarubicin,lefamulin,Major,None,,,,none,,0.001
+H0037,diroximel,nilotinib,Moderate,None,,,,none,,0.002
+H0038,ketoconazole,loperamide,Major,None,,,,none,,0.001
+H0039,bosutinib,vinblastine,None,None,,,,none,,0.002
+H0040,apixaban,nilotinib,Moderate,None,,,,none,,0.002
+H0041,acalabrutinib,amiodarone,Moderate,None,,,,none,,0.003
+H0042,fluphenazine,triptorelin,Moderate,None,,,,none,,0.0
+H0043,lenvatinib,metronidazole,Minor,None,,,,none,,0.001
+H0044,iopamidol,venetoclax,None,None,,,,none,,0.001
+H0045,midostaurin,mitotane,Major,Major,,,midostaurin#11fa3fc9:DI5,label,,0.001
+H0046,budesonide,isoprenaline,Minor,None,,,,none,,0.001
+H0047,dabrafenib,levocetirizine,None,None,,,,none,,0.001
+H0048,doxepin,imipramine,Moderate,None,,,,none,,0.001
+H0049,baricitinib,ruxolitinib,Major,None,,,,none,,0.001
+H0050,levofloxacin,ozanimod,Major,None,,,,none,,0.004
+H0051,edoxaban,nelarabine,None,None,,,,none,,0.002
+H0052,bortezomib,goserelin,None,None,,,,none,,0.002
+H0053,isoprenaline,prednisone,Minor,None,,,,none,,0.001
+H0054,cyproheptadine,zidovudine,None,None,,,,none,,0.002
+H0055,degarelix,gilteritinib,Moderate,None,,,,none,,0.001
+H0056,efavirenz,prednisolone,Moderate,None,,,,none,,0.001
+H0057,bortezomib,mitoxantrone,None,None,,,,none,,0.001
+H0058,nelarabine,upadacitinib,Major,None,,,,none,,0.001
+H0059,flutamide,ribociclib,Major,None,,,,none,,0.001
+H0060,efavirenz,somatotropin,Moderate,None,,,,none,,0.002
+H0061,prednisolone,vilanterol,Minor,None,,,,none,,0.002
+H0062,macimorelin,ozanimod,Major,None,,,,none,,0.0
+H0063,clofarabine,sodium,None,None,,,,none,,0.001
+H0064,upadacitinib,varicella zoster vaccine,Major,None,,,,none,,0.0
+H0065,carvedilol,metformin,None,None,,,,none,,0.002
+H0066,etoposide,idelalisib,Moderate,None,,,,none,,0.001
+H0067,dapsone,quetiapine,None,None,,,,none,,0.004
+H0068,cenobamate,olaparib,Major,None,,,,none,,0.001
+H0069,entrectinib,vandetanib,Major,None,,,,none,,0.002
+H0070,clofedanol,primidone,Moderate,None,,,,none,,0.001
+H0071,leflunomide,tofacitinib,Major,None,,,,none,,0.004
+H0072,alemtuzumab,canakinumab,Moderate,None,,,,none,,0.003
+H0073,acetylsalicylic acid,fosphenytoin,Minor,None,,,,none,,0.002
+H0074,iopamidol,zafirlukast,None,None,,,,none,,0.001
+H0075,cimetidine,phenobarbital,Minor,None,,,,none,,0.001
+H0076,gatifloxacin,thalidomide,Moderate,None,,,,none,,0.002
+H0077,dronedarone,osimertinib,Major,None,,,,none,,0.002
+H0078,asenapine,ciprofloxacin,None,None,,,,none,,0.004
+H0079,epinephrine,salicylic acid,None,None,,,,none,,0.001
+H0080,abiraterone,crizotinib,Major,None,,,,none,,0.001
+H0081,osimertinib,vemurafenib,Major,None,,,,none,,0.0
+H0082,calaspargase pegol,tocilizumab,Moderate,None,,,,none,,0.002
+H0083,irinotecan,magnesium carbonate,None,None,,,,none,,0.002
+H0084,hydroxychloroquine,lumefantrine,Major,None,,,,none,,0.001
+H0085,ocrelizumab,upadacitinib,Major,None,,,,none,,0.001
+H0086,clemastine,clomipramine,Moderate,None,,,,none,,0.002
+H0087,apixaban,cyclosporine,Moderate,None,,,,none,,0.0
+H0088,dabrafenib,prasugrel,None,None,,,,none,,0.001
+H0089,monomethyl,niraparib,Moderate,None,,,,none,,0.001
+H0090,anakinra,procarbazine,Moderate,None,,,,none,,0.001
+H0091,loperamide,primaquine,Moderate,None,,,,none,,0.0
+H0092,cyclophosphamide,methotrexate,None,None,,,,none,,0.001
+H0093,dexamethasone,methylprednisolone,None,None,,,,none,,0.001
+H0094,bosentan,pentamidine,None,None,,,,none,,0.001
+H0095,fingolimod,toremifene,Major,None,,,,none,,0.002
+H0096,carbinoxamine,clopidogrel,None,None,,,,none,,0.001
+H0097,dronedarone,hydroxychloroquine,Major,None,,,,none,,0.0
+H0098,glasdegib,pasireotide,Major,None,,,,none,,0.001
+H0099,fingolimod,selpercatinib,Major,None,,,,none,,0.001
+H0100,carboplatin,theophylline,None,None,,,,none,,0.002
+H0101,acalabrutinib,ivacaftor,Moderate,None,,,,none,,0.001
+H0102,adalimumab,hyoscyamine,None,None,,,,none,,0.003
+H0103,amiodarone,lenvatinib,Major,None,,,,none,,0.0
+H0104,anagrelide,tramadol,Major,None,,,,none,,0.003
+H0105,carboplatin,ziprasidone,None,None,,,,none,,0.002
+H0106,abemaciclib,fluconazole,Moderate,None,,,,none,,0.001
+H0107,methotrexate,vincristine,Moderate,None,,,,none,,0.001
+H0108,cyproheptadine,tripelennamine,Moderate,None,,,,none,,0.0
+H0109,heparin,lefamulin,None,None,,,,none,,0.001
+H0110,carboplatin,fludarabine,Moderate,None,,,,none,,0.0
+H0111,acarbose,chlorpheniramine,None,None,,,,none,,0.001
+H0112,pasireotide,posaconazole,Major,None,,,,none,,0.002
+H0113,itraconazole,osimertinib,Major,None,,,,none,,0.0
+H0114,arsenic trioxide,ponatinib,None,None,,,,none,,0.002
+H0115,betamethasone,idarubicin,None,None,,,,none,,0.001
+H0116,hydrocodone,lefamulin,Moderate,None,,,,none,,0.0
+H0117,docetaxel,fluvoxamine,Moderate,None,,,,none,,0.005
+H0118,dasatinib,elagolix,Moderate,None,,,,none,,0.003
+H0119,upadacitinib,venetoclax,Major,None,,,,none,,0.0
+H0120,entrectinib,prednisone,None,None,,,,none,,0.0
+H0121,carboplatin,levofloxacin,Minor,None,,,,none,,0.0
+H0122,chlorpromazine,clarithromycin,None,None,,,,none,,0.003
+H0123,erythromycin,methotrexate,Moderate,None,,,,none,,0.001
+H0124,famotidine,nefazodone,None,None,,,,none,,0.0
+H0125,adalimumab,iohexol,None,None,,,,none,,0.002
+H0126,clostridium tetani toxoid antigen,dexamethasone,Moderate,None,,,,none,,0.0
+H0127,romidepsin,warfarin,Moderate,Major,,,romidepsin#61894b77:DI0;romidepsin#61894b77:DI1,label,,0.002
+H0128,brigatinib,tucatinib,Major,None,,,,none,,0.001
+H0129,idelalisib,methylprednisolone,Major,None,,,,none,,0.0
+H0130,natalizumab,tioguanine,Major,None,,,,none,,0.002
+H0131,theophylline,triamcinolone,Moderate,None,,,,none,,0.0
+H0132,primaquine,triclabendazole,Moderate,None,,,,none,,0.0
+H0133,bexarotene,cenobamate,Minor,None,,,,none,,0.001
+H0134,heparin,hydroxychloroquine,None,Major,,,heparin#0413f511:DI2,label,,0.0
+H0135,budesonide,ocrelizumab,Moderate,None,,,,none,,0.0
+H0136,denosumab,selpercatinib,None,None,,,,none,,0.002
+H0137,enzalutamide,vemurafenib,Major,None,,,,none,,0.001
+H0138,cyclophosphamide,gefitinib,None,None,,,,none,,0.0
+H0139,iloprost,ozanimod,Moderate,None,,,,none,,0.001
+H0140,natalizumab,osimertinib,Major,None,,,,none,,0.0
+H0141,dapsone,mitotane,Minor,None,,,,none,,0.0
+H0142,anagrelide,clemastine,None,None,,,,none,,0.0
+H0143,alogliptin,metformin,None,None,,,,none,,0.001
+H0144,lidocaine,primidone,Minor,None,,,,none,,0.0
+H0145,baricitinib,prednisone,Major,None,,,,none,,0.0
+H0146,canagliflozin,dasatinib,None,None,,,,none,,0.0
+H0147,bosentan,clofarabine,Moderate,None,,,,none,,0.0
+H0148,bupropion,methylprednisolone,Major,None,,,,none,,0.001
+H0149,fedratinib,zafirlukast,None,None,,,,none,,0.001
+H0150,metronidazole,primaquine,Minor,None,,,,none,,0.0
+H0151,cimetidine,hydrocodone,Major,None,,,,none,,0.0
+H0152,escitalopram,lapatinib,Major,None,,,,none,,0.002
+H0153,certolizumab pegol,ocrelizumab,Major,None,,,,none,,0.001
+H0154,iopamidol,ruxolitinib,None,None,,,,none,,0.0
+H0155,citalopram,ivacaftor,Minor,None,,,,none,,0.001
+H0156,interferon beta-1a,rivaroxaban,None,None,,,,none,,0.002
+H0157,enzalutamide,promethazine,Moderate,None,,,,none,,0.0
+H0158,dextromethorphan,escitalopram,Major,None,,,,none,,0.0
+H0159,disopyramide,romidepsin,Major,None,,,,none,,0.001
+H0160,brompheniramine,triptorelin,None,None,,,,none,,0.0
+H0161,moxifloxacin,primaquine,Major,None,,,,none,,0.0
+H0162,everolimus,venlafaxine,None,None,,,,none,,0.005
+H0163,glycopyrronium,paclitaxel,None,None,,,,none,,0.002
+H0164,azathioprine,methadone,None,None,,,,none,,0.001
+H0165,carbamazepine,dapsone,Minor,None,,,,none,,0.002
+H0166,anakinra,clostridium tetani toxoid antigen,Moderate,None,,,,none,,0.0
+H0167,bicalutamide,nilotinib,Major,None,,,,none,,0.001
+H0168,larotrectinib,nefazodone,Major,None,,,,none,,0.001
+H0169,bedaquiline,sertraline,None,None,,,,none,,0.002
+H0170,flutamide,vinorelbine,None,None,,,,none,,0.001
+H0171,bortezomib,metformin,Moderate,None,,,,none,,0.0
+H0172,canakinumab,tacrolimus,Moderate,None,,,,none,,0.0
+H0173,crizotinib,darolutamide,Minor,None,,,,none,,0.0
+H0174,docetaxel,gatifloxacin,Minor,None,,,,none,,0.0
+H0175,tramadol,vilanterol,Moderate,None,,,,none,,0.001
+H0176,alemtuzumab,brigatinib,Moderate,None,,,,none,,0.0
+H0177,denosumab,diphenhydramine,None,None,,,,none,,0.0
+H0178,budesonide,formoterol,Minor,Major,,,formoterol#0ce4cd21:CI0;formoterol#0ce4cd21:DI0;formoterol#0ce4cd21:DI2,label,,0.002
+H0179,eribulin,selpercatinib,Major,None,,,,none,,0.001
+H0180,ceritinib,doxepin,Major,None,,,,none,,0.001
+H0181,bisacodyl,osilodrostat,Moderate,None,,,,none,,0.0
+H0182,betamethasone,budesonide,None,None,,,,none,,0.0
+H0183,bexarotene,tucatinib,Minor,None,,,,none,,0.0
+H0184,acetylsalicylic acid,phenytoin,Minor,None,,,,none,,0.002
+H0185,deflazacort,upadacitinib,Major,None,,,,none,,0.0
+H0186,crizotinib,fluvoxamine,Moderate,None,,,,none,,0.0
+H0187,cannabidiol,chloramphenicol,Minor,None,,,,none,,0.001
+H0188,lenvatinib,triptorelin,Moderate,None,,,,none,,0.0
+H0189,carvedilol,miconazole,None,None,,,,none,,0.0
+H0190,betamethasone,terbutaline,Minor,None,,,,none,,0.0
+H0191,buprenorphine,tofacitinib,Moderate,None,,,,none,,0.002
+H0192,thioridazine,vandetanib,Major,None,,,,none,,0.001
+H0193,aripiprazole,moxifloxacin,None,None,,,,none,,0.003
+H0194,escitalopram,nelarabine,None,None,,,,none,,0.0
+H0195,iloprost,midostaurin,None,None,,,,none,,0.0
+H0196,ketoconazole,nilutamide,Moderate,None,,,,none,,0.0
+H0197,docetaxel,pimozide,None,None,,,,none,,0.0
+H0198,celecoxib,pomalidomide,None,None,,,,none,,0.002
+H0199,fluphenazine,oxytocin,Moderate,None,,,,none,,0.0
+H0200,candida albicans,diroximel,None,None,,,,none,,0.0
+H0201,atazanavir,atropine,None,None,,,,none,,0.004
+H0202,calaspargase pegol,ethanol,Moderate,None,,,,none,,0.0
+H0203,doxorubicin,ocrelizumab,Moderate,None,,,,none,,0.0
+H0204,clostridium tetani toxoid antigen,upadacitinib,Moderate,None,,,,none,,0.0
+H0205,fedratinib,meclizine,Moderate,None,,,,none,,0.0
+H0206,metronidazole,ozanimod,Minor,None,,,,none,,0.0
+H0207,cilostazol,tripelennamine,None,None,,,,none,,0.0
+H0208,atazanavir,osilodrostat,Major,None,,,,none,,0.0
+H0209,gatifloxacin,histrelin,Major,None,,,,none,,0.0
+H0210,carfilzomib,golimumab,Major,None,,,,none,,0.002
+H0211,golimumab,primaquine,Major,None,,,,none,,0.0
+H0212,ciprofloxacin,idelalisib,Moderate,None,,,,none,,0.0
+H0213,hydroxychloroquine,oliceridine,Major,None,,,,none,,0.002
+H0214,lumefantrine,mefloquine,Major,Moderate,,,lumefantrine#7866ec19:DI0;lumefantrine#7866ec19:DI6;lumefantrine#7866ec19:WP6,label,,0.001
+H0215,bortezomib,lumacaftor,Major,None,,,,none,,0.001
+H0216,epoprostenol,tacrolimus,None,None,,,,none,,0.001
+H0217,alpelisib,lenvatinib,None,None,,,,none,,0.001
+H0218,hydrocodone,stiripentol,Major,None,,,,none,,0.001
+H0219,levofloxacin,nefazodone,None,None,,,,none,,0.0
+H0220,doxylamine,nelarabine,None,None,,,,none,,0.001
+H0221,cobicistat,fluconazole,Moderate,None,,,,none,,0.001
+H0222,darolutamide,duvelisib,Minor,None,,,,none,,0.001
+H0223,anagrelide,metronidazole,Minor,None,,,,none,,0.0
+H0224,dronedarone,peginterferon beta-1a,Moderate,None,,,,none,,0.0
+H0225,clomipramine,lorlatinib,None,None,,,,none,,0.0
+H0226,arsenic trioxide,clozapine,Major,None,,,,none,,0.003
+H0227,prednisone,vilanterol,Minor,Moderate,,,vilanterol#3a761487:WP27;vilanterol#3a761487:WP29,label,,0.0
+H0228,alemtuzumab,cobimetinib,Moderate,None,,,,none,,0.0
+H0229,clofedanol,monomethyl,None,None,,,,none,,0.0
+H0230,baricitinib,sertraline,None,None,,,,none,,0.0
+H0231,asparaginase erwinia chrysanthemi,clozapine,None,None,,,,none,,0.001
+H0232,ketoconazole,midostaurin,Major,Moderate,,,midostaurin#11fa3fc9:DI4,label,,0.0
+H0233,iopamidol,peginterferon beta-1a,Major,None,,,,none,,0.0
+H0234,golimumab,topotecan,Major,None,,,,none,,0.0
+H0235,encorafenib,epinephrine,None,None,,,,none,,0.001
+H0236,bedaquiline,heparin,None,None,,,,none,,0.0
+H0237,dabrafenib,selpercatinib,Major,None,,,,none,,0.0
+H0238,enzalutamide,moxifloxacin,Major,None,,,,none,,0.0
+H0239,haloperidol,vinorelbine,None,None,,,,none,,0.001
+H0240,clarithromycin,moxifloxacin,None,None,,,,none,,0.0
+H0241,edoxaban,pentoxifylline,Moderate,None,,,,none,,0.0
+H0242,calaspargase pegol,diroximel,None,None,,,,none,,0.0
+H0243,busulfan,ciprofloxacin,Minor,None,,,,none,,0.0
+H0244,carvedilol,salicylic acid,Minor,None,,,,none,,0.0
+H0245,mefloquine,nilutamide,Moderate,None,,,,none,,0.0
+H0246,cladribine,ixabepilone,Major,None,,,,none,,0.002
+H0247,baricitinib,epirubicin,Major,None,,,,none,,0.001
+H0248,chlorpromazine,tripelennamine,Moderate,None,,,,none,,0.0
+H0249,encorafenib,regorafenib,Major,None,,,,none,,0.001
+H0250,famotidine,ponatinib,Minor,None,,,,none,,0.0
+H0251,bosutinib,escitalopram,Major,None,,,,none,,0.0
+H0252,etanercept,nifedipine,Moderate,None,,,,none,,0.001
+H0253,bosentan,hydrocodone,Major,None,,,,none,,0.0
+H0254,erythromycin,ruxolitinib,Minor,None,,,,none,,0.0
+H0255,chloroquine,tofacitinib,None,None,,,,none,,0.001
+H0256,aprepitant,aripiprazole,Moderate,None,,,,none,,0.002
+H0257,candida albicans,cilostazol,None,None,,,,none,,0.0
+H0258,asenapine,pasireotide,Major,None,,,,none,,0.0
+H0259,chlorpromazine,upadacitinib,None,None,,,,none,,0.0
+H0260,lapatinib,tacrolimus,Moderate,None,,,,none,,0.0
+H0261,escitalopram,meclizine,Moderate,None,,,,none,,0.0
+H0262,bosutinib,candida albicans,Moderate,None,,,,none,,0.0
+H0263,fluconazole,metronidazole,Minor,None,,,,none,,0.0
+H0264,pentamidine,ziprasidone,Major,Major,,,ziprasidone#396cb4a6:CI2,label,,0.0
+H0265,ephedrine,nelarabine,None,None,,,,none,,0.001
+H0266,acetylsalicylic acid,teriflunomide,Major,None,,,,none,,0.002
+H0267,cabazitaxel,dextromethorphan,None,None,,,,none,,0.001
+H0268,ethanol,mitoxantrone,None,None,,,,none,,0.0
+H0269,bupropion,carvedilol,Moderate,None,,,,none,,0.0
+H0270,hydrocortisone,lactobacillus acidophilus,Moderate,None,,,,none,,0.0
+H0271,anakinra,ibrutinib,Moderate,None,,,,none,,0.0
+H0272,certolizumab pegol,ponatinib,Major,None,,,,none,,0.0
+H0273,doxepin,miconazole,None,None,,,,none,,0.0
+H0274,canagliflozin,morphine,None,None,,,,none,,0.0
+H0275,chlorpromazine,cimetidine,Minor,None,,,,none,,0.0
+H0276,hydrocodone,procarbazine,Major,None,,,,none,,0.0
+H0277,itraconazole,pioglitazone,Minor,None,,,,none,,0.002
+H0278,buprenorphine,ozanimod,Major,None,,,,none,,0.0
+H0279,cobimetinib,fludarabine,None,None,,,,none,,0.0
+H0280,asenapine,midostaurin,Moderate,None,,,,none,,0.0
+H0281,ixazomib,romidepsin,None,None,,,,none,,0.0
+H0282,carfilzomib,ivosidenib,None,None,,,,none,,0.001
+H0283,carvedilol,ticagrelor,Minor,None,,,,none,,0.001
+H0284,apalutamide,tocilizumab,None,None,,,,none,,0.001
+H0285,canakinumab,thioridazine,None,None,,,,none,,0.0
+H0286,abemaciclib,dabrafenib,Moderate,None,,,,none,,0.0
+H0287,glasdegib,larotrectinib,Moderate,None,,,,none,,0.0
+H0288,apixaban,gatifloxacin,None,None,,,,none,,0.0
+H0289,clostridium tetani toxoid antigen,denosumab,None,None,,,,none,,0.0
+H0290,arsenic trioxide,metronidazole,Minor,None,,,,none,,0.0
+H0291,lorlatinib,morphine,Moderate,None,,,,none,,0.0
+H0292,iopamidol,pegaspargase,None,None,,,,none,,0.0
+H0293,lithium carbonate,mefloquine,Moderate,None,,,,none,,0.001
+H0294,mitotane,primidone,Minor,None,,,,none,,0.0
+H0295,clofedanol,nilotinib,None,None,,,,none,,0.0
+H0296,isoprenaline,promethazine,Moderate,None,,,,none,,0.0
+H0297,bosentan,fluconazole,Moderate,Moderate,,,bosentan#540b6f6a:DI1,label,,0.0
+H0298,abiraterone,thioridazine,Major,Major,,,abiraterone#b36bff33:DI3,label,,0.0
+H0299,isoprenaline,ocrelizumab,None,None,,,,none,,0.0
+H0300,canakinumab,quinine,None,None,,,,none,,0.001
+H0301,anagrelide,asenapine,Major,None,,,,none,,0.0
+H0302,oxaliplatin,pasireotide,Major,None,,,,none,,0.002
+H0303,flurbiprofen,ixabepilone,None,None,,,,none,,0.001
+H0304,denosumab,sipuleucel-t,None,None,,,,none,,0.001
+H0305,duvelisib,treprostinil,None,None,,,,none,,0.001
+H0306,darolutamide,ritonavir,Moderate,None,,,,none,,0.0
+H0307,ibrutinib,triptorelin,None,None,,,,none,,0.0
+H0308,cladribine,clofedanol,None,None,,,,none,,0.0
+H0309,interferon beta-1a,vilanterol,None,None,,,,none,,0.0
+H0310,disopyramide,warfarin,Minor,None,,,,none,,0.0
+H0311,cilostazol,duvelisib,Major,None,,,,none,,0.0
+H0312,lenvatinib,nilotinib,Major,None,,,,none,,0.0
+H0313,cyproheptadine,pimozide,Moderate,None,,,,none,,0.0
+H0314,quinidine,rucaparib,Major,None,,,,none,,0.001
+H0315,olodaterol,osilodrostat,Moderate,None,,,,none,,0.0
+H0316,entrectinib,niraparib,Moderate,None,,,,none,,0.0
+H0317,docetaxel,prednisone,Minor,None,,,,none,,0.0
+H0318,citalopram,ivosidenib,Major,None,,,,none,,0.0
+H0319,carboplatin,macimorelin,None,None,,,,none,,0.0
+H0320,chlorpheniramine,prasugrel,None,None,,,,none,,0.0
+H0321,bortezomib,edoxaban,None,None,,,,none,,0.0
+H0322,denosumab,stiripentol,None,None,,,,none,,0.0
+H0323,carbamazepine,dextromethorphan,Moderate,None,,,,none,,0.0
+H0324,metronidazole,tramadol,Minor,None,,,,none,,0.0
+H0325,formoterol,olaparib,None,None,,,,none,,0.0
+H0326,oxaliplatin,vemurafenib,Major,None,,,,none,,0.0
+H0327,abiraterone,ixazomib,None,None,,,,none,,0.0
+H0328,dronedarone,methotrexate,Moderate,None,,,,none,,0.0
+H0329,cannabidiol,fluconazole,Minor,None,,,,none,,0.0
+H0330,inotuzumab ozogamicin,zafirlukast,None,None,,,,none,,0.001
+H0331,rifampicin,temsirolimus,Major,Moderate,,,temsirolimus#1c207bed:DI1;temsirolimus#1c207bed:WP20,label,,0.001
+H0332,clofarabine,etoposide,Moderate,Moderate,,,clofarabine#26b2de66:WP9,label,,0.0
+H0333,atazanavir,mepyramine,None,None,,,,none,,0.001
+H0334,lefamulin,vinorelbine,Moderate,None,,,,none,,0.0
+H0335,brompheniramine,crizotinib,None,None,,,,none,,0.0
+H0336,anakinra,duvelisib,Moderate,None,,,,none,,0.0
+H0337,asenapine,clarithromycin,Moderate,None,,,,none,,0.001
+H0338,somatotropin,venetoclax,Moderate,None,,,,none,,0.0
+H0339,fosphenytoin,lidocaine,Minor,None,,,,none,,0.0
+H0340,hydrocortisone,yellow fever vaccine,Major,None,,,,none,,0.0
+H0341,methylprednisolone,ritonavir,Major,Moderate,,,ritonavir#3c811e3e:DI34,label,,0.0
+H0342,darolutamide,triptorelin,None,None,,,,none,,0.0
+H0343,clomipramine,loperamide,Moderate,None,,,,none,,0.0
+H0344,acalabrutinib,duvelisib,Major,None,,,,none,,0.0
+H0345,etanercept,ivosidenib,None,None,,,,none,,0.0
+H0346,ketoconazole,metronidazole,Minor,None,,,,none,,0.0
+H0347,infliximab,vinorelbine,Major,None,,,,none,,0.002
+H0348,cabozantinib,deferasirox,Major,None,,,,none,,0.001
+H0349,ivosidenib,vemurafenib,Major,None,,,,none,,0.0
+H0350,glasdegib,ixabepilone,None,None,,,,none,,0.0
+H0351,atropine,pazopanib,None,None,,,,none,,0.002
+H0352,etoposide,vinorelbine,Moderate,None,,,,none,,0.0
+H0353,everolimus,ibrutinib,Moderate,None,,,,none,,0.0
+H0354,clostridium tetani toxoid antigen,epirubicin,Moderate,None,,,,none,,0.0
+H0355,betamethasone,lorlatinib,Moderate,None,,,,none,,0.0
+H0356,clemastine,vandetanib,None,None,,,,none,,0.0
+H0357,ivosidenib,repaglinide,Moderate,None,,,,none,,0.0
+H0358,bicalutamide,escitalopram,Major,None,,,,none,,0.0
+H0359,ixabepilone,triamcinolone,None,None,,,,none,,0.0
+H0360,cannabidiol,promethazine,Moderate,None,,,,none,,0.0
+H0361,deferiprone,epirubicin,Major,None,,,,none,,0.001
+H0362,certolizumab pegol,vincristine,Major,None,,,,none,,0.0
+H0363,haloperidol,iloprost,None,None,,,,none,,0.0
+H0364,mefloquine,ritonavir,Minor,None,,,,none,,0.0
+H0365,prednisolone,salbutamol,Minor,None,,,,none,,0.0
+H0366,cimetidine,hydrocortisone,None,None,,,,none,,0.0
+H0367,encorafenib,haloperidol,Major,None,,,,none,,0.0
+H0368,hydroxychloroquine,methotrexate,Minor,Moderate,,,hydroxychloroquine#7e09aeca:DI5,label,,0.0
+H0369,apixaban,ibrutinib,Major,None,,,,none,,0.0
+H0370,cyclophosphamide,ofloxacin,Minor,None,,,,none,,0.0
+H0371,bicalutamide,magnesium,Moderate,None,,,,none,,0.0
+H0372,deferasirox,sunitinib,Moderate,None,,,,none,,0.002
+H0373,ceritinib,clarithromycin,Major,None,,,,none,,0.0
+H0374,ixabepilone,voriconazole,Moderate,None,,,,none,,0.003
+H0375,fluconazole,mycophenolic acid,None,None,,,,none,,0.002
+H0376,budesonide,erythromycin,Moderate,None,,,,none,,0.0
+H0377,baricitinib,teriflunomide,Major,None,,,,none,,0.0
+H0378,atazanavir,flutamide,Minor,None,,,,none,,0.0
+H0379,cimetidine,darolutamide,Minor,None,,,,none,,0.0
+H0380,certolizumab pegol,fingolimod,Major,None,,,,none,,0.0
+H0381,citalopram,palbociclib,Minor,None,,,,none,,0.001
+H0382,dapsone,ixabepilone,Moderate,None,,,,none,,0.0
+H0383,aminophylline,roflumilast,Minor,None,,,,none,,0.002
+H0384,asparaginase erwinia chrysanthemi,clofedanol,None,None,,,,none,,0.0
+H0385,amitriptyline,ethinylestradiol,Minor,None,,,,none,,0.003
+H0386,romidepsin,zidovudine,Moderate,None,,,,none,,0.0
+H0387,paclitaxel,selpercatinib,Moderate,None,,,,none,,0.0
+H0388,erythromycin,vilanterol,Moderate,None,,,,none,,0.0
+H0389,chlorpromazine,magnesium carbonate,Minor,None,,,,none,,0.0
+H0390,fingolimod,levocetirizine,None,None,,,,none,,0.0
+H0391,ibritumomab tiuxetan,prasugrel,Major,None,,,,none,,0.001
+H0392,apixaban,ticagrelor,Major,None,,,,none,,0.0
+H0393,cyclosporine,duvelisib,Moderate,None,,,,none,,0.0
+H0394,irinotecan,upadacitinib,Major,None,,,,none,,0.0
+H0395,cladribine,ixazomib,Major,None,,,,none,,0.0
+H0396,posaconazole,ruxolitinib,Major,None,,,,none,,0.0
+H0397,doxepin,rifampicin,Minor,None,,,,none,,0.0
+H0398,enzalutamide,metronidazole,Minor,None,,,,none,,0.0
+H0399,formoterol,midostaurin,Moderate,None,,,,none,,0.0
+H0400,aminophylline,amiodarone,Moderate,None,,,,none,,0.0
+H0401,epirubicin,romidepsin,Moderate,None,,,,none,,0.0
+H0402,histrelin,osimertinib,Major,None,,,,none,,0.0
+H0403,entrectinib,hydrocodone,Moderate,None,,,,none,,0.0
+H0404,chloroquine,zidovudine,Moderate,None,,,,none,,0.0
+H0405,fostamatinib,sirolimus,Moderate,None,,,,none,,0.003
+H0406,bosutinib,ixazomib,None,None,,,,none,,0.0
+H0407,lidocaine,teriflunomide,Minor,None,,,,none,,0.0
+H0408,arsenic trioxide,thioridazine,Major,None,,,,none,,0.0
+H0409,diroximel,fingolimod,Major,None,,,,none,,0.0
+H0410,gatifloxacin,nilutamide,Major,None,,,,none,,0.0
+H0411,pazopanib,siponimod,Major,None,,,,none,,0.001
+H0412,metronidazole,sunitinib,Minor,None,,,,none,,0.0
+H0413,lumacaftor,oliceridine,Major,None,,,,none,,0.0
+H0414,everolimus,leflunomide,Major,None,,,,none,,0.0
+H0415,bupropion,diphenhydramine,Moderate,None,,,,none,,0.0
+H0416,iloprost,ivacaftor,None,None,,,,none,,0.0
+H0417,cabazitaxel,itraconazole,Moderate,Major,,,cabazitaxel#de3d9c26:DI1;itraconazole#43ded1aa:DI10,label,,0.0
+H0418,olaparib,yellow fever vaccine,Major,None,,,,none,,0.0
+H0419,ozanimod,prednisolone,Major,None,,,,none,,0.0
+H0420,codeine,diltiazem,Moderate,None,,,,none,,0.003
+H0421,carvedilol,promethazine,Moderate,None,,,,none,,0.0
+H0422,clemastine,fluphenazine,Moderate,None,,,,none,,0.0
+H0423,deferasirox,iloprost,Major,None,,,,none,,0.0
+H0424,deferasirox,quinine,Moderate,None,,,,none,,0.0
+H0425,etanercept,nefazodone,None,None,,,,none,,0.0
+H0426,fingolimod,varicella zoster vaccine,Major,None,,,,none,,0.0
+H0427,certolizumab pegol,dabrafenib,None,None,,,,none,,0.0
+H0428,cimetidine,levocetirizine,None,Moderate,,,levocetirizine#163dcce7:DI1,label,,0.0
+H0429,baricitinib,imatinib,Major,None,,,,none,,0.0
+H0430,nelarabine,ruxolitinib,Moderate,None,,,,none,,0.0
+H0431,mitoxantrone,tacrolimus,Moderate,None,,,,none,,0.0
+H0432,gilteritinib,thioridazine,Major,None,,,,none,,0.0
+H0433,entrectinib,ritonavir,Major,None,,,,none,,0.0
+H0434,canakinumab,tofacitinib,Major,None,,,,none,,0.0
+H0435,bosentan,irinotecan,Moderate,None,,,,none,,0.0
+H0436,abiraterone,ethanol,None,None,,,,none,,0.0
+H0437,cimetidine,primidone,Minor,None,,,,none,,0.0
+H0438,etravirine,peginterferon beta-1a,None,None,,,,none,,0.0
+H0439,medroxyprogesterone,pioglitazone,Minor,None,,,,none,,0.001
+H0440,cobicistat,ziprasidone,Minor,None,,,,none,,0.001
+H0441,chloroquine,lithium carbonate,Major,None,,,,none,,0.0
+H0442,arsenic trioxide,histrelin,Major,None,,,,none,,0.0
+H0443,cabazitaxel,triclabendazole,None,None,,,,none,,0.0
+H0444,clarithromycin,isoprenaline,Moderate,None,,,,none,,0.001
+H0445,clopidogrel,selexipag,Moderate,Major,,,selexipag#c604e181:DI0;selexipag#c604e181:DI1,label,,0.001
+H0446,bupropion,interferon beta-1a,Major,None,,,,none,,0.0
+H0447,cilostazol,pazopanib,Major,None,,,,none,,0.0
+H0448,ketoconazole,ticagrelor,Major,Major,,,ticagrelor#2c59ea45:DI1,label,,0.0
+H0449,midostaurin,vandetanib,Major,None,,,,none,,0.0
+H0450,ciprofloxacin,clofarabine,Minor,None,,,,none,,0.0
+H0451,dasatinib,golimumab,Major,None,,,,none,,0.0
+H0452,bupropion,vilanterol,None,None,,,,none,,0.0
+H0453,bicalutamide,ruxolitinib,Minor,None,,,,none,,0.0
+H0454,dronedarone,pasireotide,Major,None,,,,none,,0.0
+H0455,idelalisib,levofloxacin,Moderate,None,,,,none,,0.0
+H0456,acetylsalicylic acid,meclizine,None,None,,,,none,,0.0
+H0457,doxorubicin,ustekinumab,Moderate,None,,,,none,,0.003
+H0458,heparin,ibritumomab tiuxetan,Major,None,,,,none,,0.0
+H0459,clemastine,ziprasidone,Moderate,None,,,,none,,0.0
+H0460,encorafenib,pazopanib,Moderate,None,,,,none,,0.0
+H0461,canakinumab,ibritumomab tiuxetan,Moderate,None,,,,none,,0.0
+H0462,gatifloxacin,mitoxantrone,Minor,None,,,,none,,0.0
+H0463,ribociclib,vemurafenib,Major,None,,,,none,,0.0
+H0464,candida albicans,fluphenazine,None,None,,,,none,,0.0
+H0465,cabazitaxel,cenobamate,Moderate,None,,,,none,,0.0
+H0466,ixabepilone,lactobacillus acidophilus,Moderate,None,,,,none,,0.0
+H0467,histrelin,vilanterol,Moderate,None,,,,none,,0.0
+H0468,epirubicin,metronidazole,Minor,None,,,,none,,0.0
+H0469,cyclophosphamide,roflumilast,Moderate,None,,,,none,,0.0
+H0470,deferasirox,larotrectinib,Moderate,None,,,,none,,0.0
+H0471,ceritinib,sunitinib,Major,None,,,,none,,0.0
+H0472,clotrimazole,lactobacillus acidophilus,None,None,,,,none,,0.0
+H0473,cobicistat,escitalopram,Minor,None,,,,none,,0.0
+H0474,cyclosporine,prednisone,Moderate,Moderate,,,prednisone#0062fcc7:DI3;prednisone#0062fcc7:DI11,label,,0.0
+H0475,magnesium carbonate,tacrolimus,Minor,None,,,,none,,0.0
+H0476,daunorubicin,fingolimod,Major,None,,,,none,,0.001
+H0477,aldesleukin,tofacitinib,Major,None,,,,none,,0.001
+H0478,brentuximab vedotin,entrectinib,Moderate,None,,,,none,,0.001
+H0479,arsenic trioxide,lithium carbonate,Major,None,,,,none,,0.0
+H0480,clofedanol,primaquine,None,None,,,,none,,0.0
+H0481,oliceridine,ozanimod,Major,None,,,,none,,0.0
+H0482,celecoxib,triamcinolone,Moderate,None,,,,none,,0.0
+H0483,chloramphenicol,peginterferon beta-1a,None,None,,,,none,,0.0
+H0484,bexarotene,ribociclib,Moderate,None,,,,none,,0.0
+H0485,docetaxel,ibritumomab tiuxetan,None,None,,,,none,,0.0
+H0486,coccidioides immitis spherule,nelarabine,Moderate,None,,,,none,,0.001
+H0487,carbinoxamine,diclofenac,None,None,,,,none,,0.002
+H0488,carboplatin,carfilzomib,Moderate,None,,,,none,,0.0
+H0489,bexarotene,fluconazole,Minor,None,,,,none,,0.0
+H0490,clopidogrel,phenytoin,Minor,None,,,,none,,0.0
+H0491,coccidioides immitis spherule,enzalutamide,None,None,,,,none,,0.0
+H0492,osimertinib,phenobarbital,Major,None,,,,none,,0.0
+H0493,acarbose,celecoxib,None,None,,,,none,,0.0
+H0494,pazopanib,tamoxifen,Moderate,None,,,,none,,0.002
+H0495,brentuximab vedotin,procarbazine,None,None,,,,none,,0.0
+H0496,hydrocortisone,imatinib,Moderate,None,,,,none,,0.0
+H0497,histrelin,selpercatinib,Major,None,,,,none,,0.0
+H0498,ethinylestradiol,phenobarbital,Major,None,,,,none,,0.0
+H0499,celecoxib,oliceridine,Moderate,None,,,,none,,0.0
+H0500,acalabrutinib,acarbose,None,None,,,,none,,0.0
+H0501,daunorubicin,escitalopram,Major,None,,,,none,,0.0
+H0502,darolutamide,tioguanine,None,None,,,,none,,0.0
+H0503,cimetidine,ethanol,Minor,None,,,,none,,0.0
+H0504,inotuzumab ozogamicin,metronidazole,Minor,None,,,,none,,0.0
+H0505,formoterol,goserelin,Moderate,None,,,,none,,0.0
+H0506,glyburide,somatotropin,Moderate,None,,,,none,,0.001
+H0507,bosutinib,clemastine,None,None,,,,none,,0.0
+H0508,clofarabine,gatifloxacin,Minor,None,,,,none,,0.0
+H0509,fosphenytoin,tacrolimus,Major,None,,,,none,,0.0
+H0510,degarelix,monomethyl,None,None,,,,none,,0.0
+H0511,natalizumab,romidepsin,Major,None,,,,none,,0.0
+H0512,famotidine,fosphenytoin,Moderate,None,,,,none,,0.0
+H0513,ethinylestradiol,zidovudine,Minor,None,,,,none,,0.0
+H0514,lumefantrine,metronidazole,Minor,None,,,,none,,0.0
+H0515,epinephrine,posaconazole,None,None,,,,none,,0.0
+H0516,efavirenz,ticagrelor,Moderate,None,,,,none,,0.0
+H0517,famotidine,toremifene,Moderate,None,,,,none,,0.0
+H0518,clopidogrel,interferon beta-1b,None,None,,,,none,,0.001
+H0519,haloperidol,irinotecan,None,None,,,,none,,0.0
+H0520,bosentan,selexipag,None,None,,,,none,,0.0
+H0521,acalabrutinib,apixaban,Major,None,,,,none,,0.0
+H0522,fludarabine,quetiapine,None,None,,,,none,,0.001
+H0523,mitoxantrone,upadacitinib,Major,None,,,,none,,0.0
+H0524,ivosidenib,tucatinib,Moderate,None,,,,none,,0.0

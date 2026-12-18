@@ -1,0 +1,41 @@
+pair_id,drug_a,drug_b,true,pred_severity,mechanism,action,citations,evidence,error,seconds
+D0000,macimorelin,magnesium carbonate,None,None,,,,none,,0.001
+D0001,apixaban,flurbiprofen,Major,None,,,,none,,0.003
+D0002,monomethyl,osilodrostat,None,None,,,,none,,0.001
+D0003,clotrimazole,trabectedin,Moderate,None,,,,none,,0.001
+D0004,bosentan,darolutamide,Moderate,None,,,,none,,0.001
+D0005,quinidine,trastuzumab emtansine,None,None,,,,none,,0.002
+D0006,ozanimod,palbociclib,Major,None,,,,none,,0.002
+D0007,natalizumab,tofacitinib,Major,None,,,,none,,0.004
+D0008,carbinoxamine,phenobarbital,Moderate,None,,,,none,,0.001
+D0009,diclofenac,rivaroxaban,Major,None,,,,none,,0.003
+D0010,olaparib,oxaliplatin,Moderate,None,,,,none,,0.002
+D0011,idelalisib,ponatinib,Moderate,None,,,,none,,0.002
+D0012,carboplatin,ciprofloxacin,Minor,None,,,,none,,0.003
+D0013,idelalisib,triamcinolone,Major,None,,,,none,,0.001
+D0014,docetaxel,osilodrostat,Moderate,None,,,,none,,0.003
+D0015,methotrexate,trabectedin,Moderate,None,,,,none,,0.001
+D0016,peginterferon beta-1a,vilanterol,None,None,,,,none,,0.003
+D0017,sipuleucel-t,vemurafenib,None,None,,,,none,,0.001
+D0018,bedaquiline,pentamidine,Major,None,,,,none,,0.001
+D0019,ketoconazole,pegaspargase,Moderate,None,,,,none,,0.001
+D0020,doxorubicin,sunitinib,Moderate,None,,,,none,,0.003
+D0021,encorafenib,hydroxychloroquine,Major,None,,,,none,,0.002
+D0022,lidocaine,meclizine,None,None,,,,none,,0.0
+D0023,duvelisib,vinblastine,Moderate,None,,,,none,,0.001
+D0024,cenobamate,deflazacort,Major,None,,,,none,,0.002
+D0025,pentamidine,varicella zoster vaccine,None,None,,,,none,,0.0
+D0026,carbamazepine,lapatinib,Moderate,Major,,,carbamazepine#047bc284:DI5;carbamazepine#047bc284:DI6;lapatinib#50d0dd0c:DI4,label,,0.003
+D0027,sorafenib,varicella zoster vaccine,None,None,,,,none,,0.001
+D0028,glyburide,sodium,Minor,None,,,,none,,0.002
+D0029,rivaroxaban,tofacitinib,None,None,,,,none,,0.0
+D0030,clopidogrel,fosphenytoin,Minor,None,,,,none,,0.002
+D0031,crizotinib,histrelin,Major,None,,,,none,,0.001
+D0032,bosutinib,mitotane,Major,None,,,,none,,0.002
+D0033,isoprenaline,ofloxacin,Moderate,None,,,,none,,0.001
+D0034,sipuleucel-t,zafirlukast,None,None,,,,none,,0.001
+D0035,nilotinib,pegaspargase,Moderate,None,,,,none,,0.002
+D0036,lidocaine,tramadol,Major,None,,,,none,,0.003
+D0037,cobicistat,siponimod,Major,None,,,,none,,0.003
+D0038,mepyramine,olaparib,None,None,,,,none,,0.0
+D0039,nifedipine,voriconazole,None,None,,,,none,,0.003
